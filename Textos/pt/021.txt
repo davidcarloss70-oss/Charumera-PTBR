@@ -1,0 +1,330 @@
+5647 Não me convence. Que doçura de amargar!
+5648 Puxa, me rendo! Esplêndido! Bravo, mestre!
+5649 Hum, bom. Mas não precisava de tanto.
+5650 Hum, bom. Mas é um pouco luxuoso.
+5651 Hum, bom. Mas o cheiro me incomoda um pouco.
+5652 Hum, bom! Eu adoro o lámen do tio.
+5653 Hum, bom. Mas a quantidade ficou devendo.
+5654 Hum, bom. Mas podia ser mais caprichado.
+5655 Hum, bom. Mas queria o cheiro mais forte.
+5656 Hum. Lámen não costuma ser menor que isto?
+5657 Hum. Lámen não costuma ser menos luxuoso?
+5658 Hum. Lámen não costuma cheirar menos?
+5659 Hum. Lámen não costuma arder menos?
+5660 Hum. Está bom, vai.
+5661 Hum. Lámen não costuma ser um pouco maior?
+5662 Hum. Lámen não costuma ser menos chinfrim?
+5663 Hum. Lámen não costuma cheirar mais?
+5664 Hum. Lámen não costuma ser menos doce?
+5665 Tanto assim não dá. Vou deixar sobrar.
+5666 Não posso com um lámen tão luxuoso. A patroa briga.
+5667 Lámen tão fedido não dá. Fico enjoado.
+5668 Ardido assim, fico preocupado com a saúde.
+5669 Com tão pouco nem sinto que comi.
+5670 Coisa pobre deixa o coração pobre.
+5671 Falta muito cheiro de lámen.
+5672 Doce demais, nem parece lámen.
+5673 Velho, o seu lámen é o máximo! É bem o meu gosto.
+5674 Beleza, bom. Mas está encorpado demais.
+5675 Beleza, bom. Mas está gorduroso demais.
+5676 Beleza, bom. Mas o cheiro me incomoda.
+5677 Beleza, bom. Mas o ardor me incomoda.
+5678 Beleza, bom. Adoro este sabor profundo.
+5679 Beleza, bom. Mas prefiro mais encorpado.
+5680 Beleza, bom. Mas prefiro mais gorduroso.
+5681 Beleza, bom. Mas prefiro com mais cheiro.
+5682 Beleza, bom. Mas o doce me incomoda.
+5683 ...Hum. Prefiro um lámen mais leve.
+5684 ...Hum. Prefiro com menos gordura.
+5685 ...Hum. Prefiro com o cheiro mais fraco.
+5686 ...Hum. Prefiro menos ardido.
+5687 Hum, acho razoável.
+5688 ...Hum. Prefiro um lámen mais encorpado.
+5689 ...Hum. Prefiro mais gorduroso.
+5690 ...Hum. Prefiro com o cheiro mais forte.
+5691 ...Hum. Prefiro mais picante.
+5692 Gosto de encorpado, mas tanto assim não.
+5693 Gosto de encorpado, mas tanta gordura não.
+5694 Gosto de cheiro forte, mas tanto assim não.
+5695 Gosto de estímulo, mas tão ardido não.
+5696 Gosto de encorpado, tem de ser mais grosso.
+5697 Gosto de encorpado, tem de ter mais gordura.
+5698 É lámen, tem de cheirar mais forte.
+5699 É lámen, tem de ser mais picante.
+5700 Isto é irresistível!! Satisfeitíssimo! Conto com você, patrão.
+5701 Patrão, é bom. Mas é um tantinho demais.
+5702 Patrão, é bom. Mas não é meio luxuoso?
+5703 Patrão, é bom. Mas o cheiro incomoda um tantinho.
+5704 Patrão, é bom. Mas não arde um tantinho demais?
+5705 Patrão, é bom. Um lámen destes eu comia todo dia.
+5706 Patrão, é bom. Mas não é um tantinho pouco?
+5707 Patrão, é bom. Mas queria um tico mais de capricho.
+5708 Patrão, é bom. Faltou um cheirinho de "isto é lámen".
+5709 Patrão, é bom. Mas não está um tantinho doce?
+5710 Hum. Patrão, isto é um tantinho demais.
+5711 Hum. Patrão, isto é um tantinho luxuoso.
+5712 Hum. Patrão, o cheiro é um tantinho forte.
+5713 Hum. Patrão, o ardor é um tantinho forte.
+5714 Hum. É isso, patrão?
+5715 Hum. Patrão, isto é um tantinho pouco.
+5716 Hum. Patrão, isto é um tantinho mixuruca.
+5717 Hum. Patrão, o cheiro é um tantinho fraco.
+5718 Hum. Patrão, o doce é um tantinho forte.
+5719 Ei, não dá para comer tudo, patrão! Pense no tanto que serve!
+5720 Ei, nunca vi um lámen tão luxuoso, patrão!
+5721 Ei, fedido assim perco a fome, patrão!
+5722 Ei, este lámen arde de matar, patrão!
+5723 Nem senti que comi, patrão! Saco vazio não para em pé!
+5724 Patrão, é sério? Servir um lámen tão chinfrim ao freguês?
+5725 Sem cheiro de "isto é lámen" não se chama lámen!
+5726 Ei, este lámen é doce de matar, patrão!
+5727 Vou te contá, que sabor! Tô besta, sô!
+5728 Ufa, é bão. Mas não dou conta de tanto.
+5729 Ufa, é bão. Mas é chique demais, sô.
+5730 Ufa, é bão. Mas não dá pra tirá esse fedor?
+5731 Ufa, é bão. Mas pra mim arde um bocado.
+5732 Ufa, é bão. A minha muié vai adorá.
+5733 Ufa, é bão. Mas não dá pra pô um pouco mais?
+5734 Ufa, é bão. Mas tá meio sem graça, sô.
+5735 Ufa, é bão. Mas falta cheiro de lámen.
+5736 Ufa, é bão. Mas não tá meio doce?
+5737 Hum. É mais do que eu guento comê.
+5738 Hum. Chique assim nem eu nem a muié vem todo dia.
+5739 Hum. Não dá pra amansá esse cheiro?
+5740 Hum. Não dá pra amansá esse ardor?
+5741 É. Não tá razoável de bão?
+5742 Hum. Não dá pra pô um bocado mais?
+5743 Hum. Tá meio pobrinho, sô.
+5744 Hum. Falta um cheiro de lámen.
+5745 Hum. Tá me parecendo meio doce.
+5746 Ara! Sobra tanto que é pecado com o céu!
+5747 Ara! Luxo desse só no Ano-Novo!
+5748 Ara! Um fedor de entortá o nariz!
+5749 Nossa, que ardume! Vai saí fogo da boca!
+5750 Nossa, que pouquinho! Não enche nem o buraco do dente!
+5751 Ara! Simplório demais, sô!
+5752 Ara! Não cheira nada a lámen!
+5753 Ara! Que doçura enjoada!
+5754 Que delícia! Dá força pra pescá até baleia!
+5755 É bom, patrão! Mas não é meio muito?
+5756 É bom, patrão! Mas não é meio luxuoso?
+5757 É bom, patrão! Mas esse cheiro não dá.
+5758 É bom, patrão! Mas não arde um pouco?
+5759 Isto é lámen de homem do mar! Gostei, patrão!
+5760 É bom, patrão! Mas não é meio pouco?
+5761 É bom, patrão! Mas não tá meio pobre?
+5762 É bom, patrão! Mas falta um cheiro de lámen.
+5763 É bom, patrão! Mas não tá meio doce?
+5764 Hum. Patrão, tanta comida não dá.
+5765 Hum. Patrão, tanto luxo não dá.
+5766 Hum. Patrão, esse fedor não dá.
+5767 Hum. Patrão, ardido assim não dá.
+5768 Tá mais ou menos, patrão.
+5769 Hum. Patrão, tão pouco não dá.
+5770 Hum. Patrão, essa pobreza não dá.
+5771 Hum. Patrão, lámen sem cheiro não dá.
+5772 Hum. Patrão, doce assim não dá.
+5773 Patrão, não me tome por bobo! Nem marujo come tanto.
+5774 Patrão, não me tome por bobo! Não gosto de luxo.
+5775 Patrão, não me tome por bobo! O fedor entorta o nariz.
+5776 Patrão, não me tome por bobo! A boca virou um mar de fogo.
+5777 Patrão, não me tome por bobo! Isto não enche a barriga.
+5778 Patrão, não me tome por bobo! Não gosto de miséria.
+5779 Patrão, não me tome por bobo! Sem cheiro não é lámen.
+5780 Patrão, não me tome por bobo! Doce assim não é lámen.
+5781 Uau! Fúria! Um milhão de cavalos de sabor! Grande OK!
+5782 É bom, é! Eu, fã do leve, queria um pouco mais ralo, é!
+5783 É bom, é! Eu, fã do leve, queria menos gordura, é!
+5784 É bom, é! Mas o cheiro me incomoda, é!
+5785 É bom, é! Mas o ardor me incomoda, é!
+5786 É bom, é! Iei! Lámen assim é que é, é!
+5787 É bom, é! Sou fã do leve, mas pode ser mais grosso!
+5788 É bom, é! Sou fã do leve, mas pode ter mais gordura!
+5789 É bom, é! Mas quero mais cheiro de lámen, é!
+5790 É bom, é! Mas acho meio doce, é!
+5791 Hum. Para fã de caldo leve, este é grosso demais, é!
+5792 Hum. Para fã de caldo leve, é gordo demais, é!
+5793 Hum. Este cheiro me incomoda, é!
+5794 Hum. Este ardor me incomoda, é!
+5795 Hum. Um lámen razoável, é!
+5796 Hum. Até para fã do leve este caldo é ralo, é!
+5797 Hum. Até para fã do leve falta gordura, é!
+5798 Hum. Queria mais cheiro de lámen, é!
+5799 Hum. Este doce me incomoda, é!
+5800 Sou do caldo leve, tão grosso não desce, é!
+5801 Sou do caldo leve, tanta gordura pesa, é!
+5802 Lámen fedido assim não dá, é! Embrulha o estômago, é!
+5803 ...Vou ser piloto!
+5804 Mesmo fã do leve, caldo tão ralo não dá, é!
+5805 Mesmo fã do leve, sem gordura não dá, é!
+5806 Falta muito cheiro de lámen, é!
+5807 Doce demais, nem parece lámen, é!
+5808 Patrão, que emoção! Vi uma pequena felicidade na tigela.
+5809 É gostoso, patrão. Mas a quantidade me incomodou.
+5810 É gostoso, patrão. Mas o luxo me incomodou.
+5811 É gostoso, patrão. Mas o cheiro me incomodou.
+5812 É gostoso, patrão. Mas o ardor me incomodou.
+5813 É gostoso, patrão. Este lámen me deixa pleno.
+5814 É gostoso, patrão. Mas achei pouco.
+5815 É gostoso, patrão. Mas pareceu faltar requinte.
+5816 É gostoso, patrão. Mas não sinto o cheiro de lámen...
+5817 É gostoso, patrão. Mas o doce me incomodou.
+5818 Huum. Não será um pouquinho demais?
+5819 Huum. Não será um pouquinho luxuoso?
+5820 Huum. Não será o cheiro um pouquinho forte?
+5821 Huum. Não será o ardor um pouquinho forte?
+5822 Hum. Um lámen razoável, talvez?
+5823 Huum. Não será um pouquinho pouco?
+5824 Huum. Não será um pouquinho pobre?
+5825 Huum. Não faltará um pouquinho de cheiro de lámen?
+5826 Huum. Não será o tempero um pouquinho doce?
+5827 Desculpe. Era demais e sobrou.
+5828 Desculpe. Só ingrediente de luxo me cansa.
+5829 Desculpe. Esse cheiro me tira o apetite.
+5830 Desculpe. Forte demais, não consigo mais.
+5831 Desculpe. É pouco demais.
+5832 Desculpe. Assim está pobre demais.
+5833 Desculpe. Não sinto o cheiro típico neste lámen.
+5834 Desculpe. Doce demais, não consigo mais.
+5835 Ótimo! Não há lámen assim! Dinheiro não é problema! Capriche!
+5836 Gahaha, bom. Mas não preciso de tanto.
+5837 Gahaha, bom. Mas até para mim é meio luxuoso.
+5838 Gahaha, bom. Mas o cheiro me incomoda.
+5839 Gahaha, bom. Mas o ardor me incomoda.
+5840 Gahaha, bom. Um lámen assim quero todo dia.
+5841 Gahaha, bom. Mas a quantidade ficou devendo.
+5842 Gahaha, bom. Mas sem mais capricho fico em apuros.
+5843 Gahaha, bom. Mas queria mais cheiro de lámen.
+5844 Gahaha, bom. Mas acho meio doce.
+5845 Muu. Não consigo comer tanto.
+5846 Muu. Tanto luxo nem eu todo dia.
+5847 Muu. Não me agrada este cheiro.
+5848 Muu. Não me agrada este ardor.
+5849 Hum. Um lámen razoável.
+5850 Muu. Sem um pouco mais, não me farto.
+5851 Muu. Um lámen tão pobre não me fica bem.
+5852 Muu. Sem cheiro de lámen não me agrada.
+5853 Muu. Sem tempero picante não me agrada.
+5854 Quer me irritar! Comer tanto faz mal.
+5855 Quer me irritar! Luxo tem limite.
+5856 Quer me irritar! Não se come lámen tão fedido!
+5857 Quer me irritar! Não acha isto ardido? Não dá!
+5858 Quer me irritar! Isto não forra o estômago!
+5859 Quer me irritar! De tão pobre dá vontade de chorar!
+5860 Quer me irritar! Sem cheiro nem parece lámen!
+5861 Quer me irritar! Lámen doce não dá, velho!
+5862 Ei, tio! Me conte o segredo deste sabor!
+5863 O seu lámen é sempre bom. Só a fartura me incomoda.
+5864 O seu lámen é sempre bom. Só o luxo me incomoda.
+5865 O seu lámen é sempre bom. Só o cheiro me incomoda.
+5866 O seu lámen é sempre bom. Só o ardor me incomoda.
+5867 O seu lámen é sempre bom. Este vale a pena.
+5868 O seu lámen é sempre bom. Só é meio pouco.
+5869 O seu lámen é sempre bom. Só queria mais requinte.
+5870 O seu lámen é sempre bom. Só o aroma está fraco.
+5871 O seu lámen é sempre bom. Só o doce me incomoda.
+5872 Hum. É um tiquinho farto para mim.
+5873 Hum. Não é um tiquinho luxuoso demais?
+5874 Hum. Este cheiro fica no meu nariz.
+5875 Hum. Não é um tiquinho ardido?
+5876 Hum. Queria um tiquinho mais.
+5877 Hum. Aquele aroma de lámen está fraco.
+5878 Hum. Não é um tiquinho doce?
+5879 É farto demais. As vizinhas achariam o mesmo.
+5880 Lámen fedido assim não se come.
+5881 Ardido demais! As vizinhas achariam o mesmo.
+5882 Nem dona de casa se farta com isto!
+5883 Que lámen chinfrim! É indireta porque vivo economizando!?
+5884 Não tem nada daquele aroma de lámen!
+5885 Doce demais! As vizinhas achariam o mesmo.
+5886 Nossa, lámen é tão bom assim! Amanhã como de novo!
+5887 Sempre gostoso. Só a quantidade me incomoda.
+5888 Sempre gostoso. Só o luxo me incomoda.
+5889 Sempre gostoso. Só o cheiro me incomoda.
+5890 Sempre gostoso. Só o ardor parece forte.
+5891 Sempre gostoso. Todo dia e não enjoa.
+5892 Sempre gostoso. Só o pouco me incomoda.
+5893 Sempre gostoso. Só queria mais requinte.
+5894 Sempre gostoso. Só parece não cheirar a lámen.
+5895 Sempre gostoso. Só parece meio doce.
+5896 Pois é. É meio muito.
+5897 Pois é. Com tanto luxo não venho todo dia.
+5898 Pois é. O cheiro atrapalha de comer.
+5899 Pois é. É um pouco forte para mim.
+5900 Pois é. Será que é dos bons?
+5901 Pois é. Eu queria um pouco mais.
+5902 Pois é. Eu queria mais requinte.
+5903 Pois é. Queria mais cheiro de lámen.
+5904 Pois é. Está meio doce para mim.
+5905 Ai, ai, é comida demais. Não acha, não?
+5906 Ai, ai, é luxo demais. Não acha, não?
+5907 Ai, ai, o cheiro é forte demais. Não acha, não?
+5908 Ai, ai, é ardido demais. Não acha, não?
+5909 Ai, ai, é pouco demais. Não acha, não?
+5910 Ai, ai, é mísero demais. Não acha, não?
+5911 Ai, ai, não cheira nada a lámen. Não acha, não?
+5912 Ai, ai, é doce demais. Não acha, não?
+5913 Tô besta! Vou contá desse lámen bão pro meu marido!
+5914 Hihi, é bão. Mas é demais, num guento.
+5915 Hihi, é bão. Mas é chique demais, sô.
+5916 Hihi, é bão. Mas o cheiro forte me incomoda.
+5917 Hihi, é bão. Mas arde um tiquim demais.
+5918 Hihi, é bão. O meu marido vai adorá.
+5919 Hihi, é bão. Mas é poquim demais.
+5920 Hihi, é bão. Mas é chinfrim demais.
+5921 Hihi, é bão. Mas o cheiro é fraco demais.
+5922 Hihi, é bão. Mas é doce demais.
+5923 Hum. Mas é um tantão de comida, sô.
+5924 Hum. Chique assim num dá pra vim todo dia.
+5925 Hum. Mas que cheiro forte, sô.
+5926 Hum. Mas que lámen ardido, sô.
+5927 Hum. Num tá razoável de bão?
+5928 Hum. É tão poquim que me aperreia.
+5929 Hum. Mas que lámen pobrim, sô.
+5930 Hum. Mas que lámen sem cheiro, sô.
+5931 Hum. Mas que lámen doce, sô.
+5932 Ninguém dá conta, vai sobrá, é desperdício!
+5933 Luxo que nem no Ano-Novo, o céu castiga!
+5934 Lámen fedido assim murcha a gente antes de comê!
+5935 Ardido assim a boca incha!
+5936 Com esse tiquim o corpo num guenta!
+5937 Mesmo de carrinho, isto é mixuruca demais!
+5938 Lámen sem cheiro num dá vontade de comê!
+5939 Doce assim nem sei o que tô comendo!
+5940 Achar um lámen tão bom no meio da viagem! Que alegria!
+5941 Ai, que delícia! Só a fartura me incomoda um pouco.
+5942 Ai, que delícia! Só o luxo me incomoda um pouco.
+5943 Ai, que delícia! Só o cheiro que fica me incomoda.
+5944 Ai, que delícia! Só o ardor me incomoda um pouco.
+5945 Ai, que delícia! Que alegria.
+5946 Ai, que delícia! Só o pouco me incomoda.
+5947 Ai, que delícia! Só a simplicidade me incomoda.
+5948 Ai, que delícia! Só o pouco cheiro me incomoda.
+5949 Ai, que delícia! Só o doce me incomoda um pouco.
+5950 Ufa. É um pouco demais para mim.
+5951 Ufa. É luxuoso demais para mim.
+5952 Ufa. Este cheiro fica no meu nariz.
+5953 Ufa. É ardido demais para mim.
+5954 Ufa. Razoável.
+5955 Ufa. É um pouco pouco para mim.
+5956 Ufa. Queria um pouco mais caprichado.
+5957 Ufa. Aquele cheiro de lámen está fraco.
+5958 Ufa. É doce demais para mim.
+5959 Ora essa, é demais. Não acha?
+5960 Ora essa, é luxo demais. Não acha?
+5961 Ora essa, tão fedido não dá. Não acha?
+5962 Ora essa, é ardido demais. Não acha?
+5963 Ora essa, é pouco demais. Não acha?
+5964 Ora essa, é chinfrim demais. Não acha?
+5965 Ora essa, não cheira nada a lámen. Não acha?
+5966 Ora essa, é doce demais. Não acha?
+5967 Apreciei! Delicioso, querido, este lámen!
+5968 Hohoho, delicioso, querido. Mas a quantidade me inquieta.
+5969 Hohoho, delicioso. Mas o luxo me inquieta um tanto.
+5970 Hohoho, delicioso. Mas o odor me inquieta.
+5971 Hohoho, delicioso. Mas parece picante em demasia.
+5972 Hohoho, delicioso. Eu o comeria diariamente.
+5973 Hohoho, delicioso. Mas é pouco, o que me inquieta.
+5974 Hohoho, delicioso. Mas desejaria mais requinte.
+5975 Hohoho, delicioso. Mas parece faltar aroma de lámen.
+5976 Hohoho, delicioso. Mas parece um tanto adocicado.

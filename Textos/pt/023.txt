@@ -1,0 +1,270 @@
+6247 Isso, isso, é este. Estava esperando!
+6248 Ué, não tem. Que pena. Então quero outro lámen.
+6249 Bem.
+6250 Eu sou louco por chashu.
+6251 Este eu gostei. É um verdadeiro festival de chashu!
+6252 Este é bem bom. Se viesse um pouco mais, melhor ainda.
+6253 Hum, ponha mais chashu.
+6254 Não tem chashu? Que pena.
+6255 Então, vou comer!
+6256 Isso aí! Que delícia!
+6257 Hum!
+6258 Eu não sou muito exigente com lámen, mas
+6259 este cheiro está forte demais.
+6260 este cheiro me incomoda um pouco.
+6261 este cheiro abre o apetite.
+6262 falta um pouco de cheiro, eu acho.
+6263 com o cheiro tão fraco não abre o apetite.
+6264 No tempero, gosto de picante, mas
+6265 ardido assim não dá para comer.
+6266 isto está meio ardido.
+6267 este ardor está no ponto.
+6268 isto está meio doce.
+6269 doce assim me deixa sem jeito.
+6270 Antes de tudo, eu gosto de caldo leve, mas
+6271 Antes de tudo, eu gosto de caldo oleoso leve, mas
+6272 Antes de tudo, eu gosto de caldo cremoso leve, mas
+6273 Antes de tudo, eu gosto de caldo suave, mas
+6274 Antes de tudo, eu gosto de caldo oleoso, mas
+6275 Antes de tudo, eu gosto de caldo cremoso, mas
+6276 Antes de tudo, eu gosto de caldo encorpado, mas
+6277 isto é pesado até para mim. Grosso demais não rola.
+6278 isto talvez seja um pouco pesado.
+6279 isto é pesado até para mim. Gordo demais não rola.
+6280 isto talvez esteja um pouco gordo.
+6281 Isso aí! Que caldo bom!
+6282 isto talvez esteja um pouco leve.
+6283 isto é leve demais. Tem de ser mais encorpado.
+6284 talvez esteja leve um pouco demais.
+6285 isto é leve demais. Sem gordura nenhuma não rola.
+6286 Para o dashi, o bom é tonkotsu...
+6287 Isso aí, o dashi saiu muito bem.
+6288 Assim fica faltando alguma coisa.
+6289 (sem gosto. erro. porção grande demais)
+6290 (sem gosto. erro. porção meio grande)
+6291 (sem gosto. erro. porção meio pequena)
+6292 (sem gosto. erro. porção pequena)
+6293 (sem gosto. erro. luxo demais)
+6294 (sem gosto. erro. um pouco luxuoso)
+6295 (sem gosto. erro. um pouco pobre)
+6296 (sem gosto. erro. pobre demais)
+6297 Obrigado! Este sabor entrou no corpo! De arrepiar, tio!
+6298 Isso aí, estava bom. Obrigado!
+6299 Hum. Obrigado.
+6300 ...Na próxima, um lámen que mexa com o corpo. Cuide-se, tio.
+6301 Hum, pois é.
+6302 Coroa, um lámen, faz favor.
+6303 Eu é sempre lámen de sal, viu.
+6304 Eu é sempre lámen de missô, viu.
+6305 Eu é sempre lámen de shoyu, viu.
+6306 Aqui sempre tem este, por isso é bom.
+6307 Ué, não tem...? Que pena. Tá, deixa estar.
+6308 Opa, até que enfim.
+6309 O que eu mais gosto é o chashu.
+6310 Com esta quantidade, só digo: satisfeito.
+6311 Com um pouco mais eu ficava satisfeito.
+6312 Esta quantidade é meio pouca.
+6313 Não ter chashu é uma decepção.
+6314 Pois é, chegou a hora de comer.
+6315 Ooh! Isto é demais!
+6316 Este é bom, hein.
+6317 Hum.
+6318 Isto... está meio difícil, hein.
+6319 Tio, deixa eu falar uma coisinha.
+6320 No geral o cheiro está forte.
+6321 Segurando um pouco o cheiro ficava bom, eu acho.
+6322 O jeito do cheiro é bem o meu.
+6323 Puxando um pouco mais o cheiro ficava bom.
+6324 Sem cheiro fica faltando algo, viu.
+6325 Eu gosto é de picante.
+6326 Hum, ardido demais não sei, não.
+6327 Segurar um pouco o ardor era melhor.
+6328 Este ardor está no ponto.
+6329 Está meio adocicado, hein.
+6330 Sabor doce demais não sei, não.
+6331 O dashi de tonkotsu, que eu gosto,
+6332 saiu muito bem, que bom.
+6333 não saiu nada. Que tristeza.
+6334 Esta quantidade ninguém dá conta.
+6335 Talvez seja um pouco muito.
+6336 Esta quantidade me satisfaz.
+6337 Talvez seja um pouco pouco.
+6338 Com isto nem sinto que comi.
+6339 É luxo demais, não sei, não.
+6340 O luxo me incomoda um pouco.
+6341 Não ser luxuoso demais é honesto, é bom.
+6342 A pobreza me incomoda um pouco.
+6343 É pobre demais, não sei, não.
+6344 Obrigado! Este lámen é de respeito. Valeu, tio.
+6345 Obrigado. Estava bom, viu.
+6346 Hum, então, até.
+6347 Aaah, que desânimo. Mas força aí, viu.
+6348 Hum, pois é.
+6349 Sempre na batalha, hein!
+6350 Meu preferido é, sem dúvida, o lámen de sal.
+6351 Meu preferido é, sem dúvida, o lámen de missô.
+6352 Meu preferido é, sem dúvida, o lámen de shoyu.
+6353 No carrinho do patrão sempre tem este, que bom.
+6354 Ai, ai. Se não tem, paciência. Fico com outro.
+6355 Opa, chegou.
+6356 Eu adoro, adoro chashu.
+6357 Bravo! Que quantidade de chashu. Excelente.
+6358 Se viesse um pouco mais de chashu, nada a dizer.
+6359 Tem de pôr mais chashu, senão não quero.
+6360 Lámen sem chashu não é lámen.
+6361 Bom, vamos comer.
+6362 Uhooo! É mesmo de respeito!
+6363 Hum.
+6364 Ora, ora...
+6365 Patrão, deixa eu dizer uma coisa: este lámen
+6366 tem um cheiro metido demais.
+6367 não está ruim, mas o cheiro incomoda.
+6368 tem um cheiro que atiça o apetite, que coisa!
+6369 com um pouco mais de cheiro ficava tentador.
+6370 não tem aquele cheiro tentador.
+6371 Eu gosto mesmo é de picante, mas
+6372 isto passou do ponto no ardor.
+6373 o sabor está um tiquinho ardido.
+6374 o ardor está mais ou menos isso.
+6375 o sabor está um tiquinho doce.
+6376 isto está doce demais.
+6377 Eu fico contente com caldo leve.
+6378 Eu fico contente com caldo oleoso leve.
+6379 Eu fico contente com caldo cremoso leve.
+6380 Eu fico contente com caldo suave.
+6381 Eu fico contente com caldo oleoso.
+6382 Eu fico contente com caldo cremoso.
+6383 Eu fico contente com caldo encorpado.
+6384 Por esse lado, este está denso demais.
+6385 Por esse lado, está só um tiquinho encorpado.
+6386 Por esse lado, este está gordo demais.
+6387 Por esse lado, está só um tiquinho gorduroso.
+6388 É isto, patrão. Que caldo bom.
+6389 Por esse lado, está só um tiquinho leve.
+6390 Por esse lado, este é sem graça de tão leve.
+6391 Por esse lado, falta impacto de gordura.
+6392 Para o dashi, é tonkotsu.
+6393 Boa! Que dashi bom.
+6394 Mas com este dashi não dá.
+6395 Que lámen irresistível! O cansaço do corpo vai embora!
+6396 Patrão, estava bom.
+6397 Hum, então, até.
+6398 Lámen é a minha energia. Da próxima quero um de profissional.
+6399 Hum, pois é.
+6400 Boa noite, patrão.
+6401 Meu preferido é~, sem dúvida, o lámen de sal~.
+6402 Meu preferido é~, sem dúvida, o lámen de missô~.
+6403 Meu preferido é~, sem dúvida, o lámen de shoyu~.
+6404 Isso, é este~! É bom~, sem dúvida.
+6405 Que pena, não tem~. ...Ah, tudo bem~.
+6406 Uí~~, chegou...
+6407 (sem gosto. erro. cobertura = porco)
+6408 Cobertura... cebolinha. É isto~.
+6409 Que bom~. O máximo, que cheiro bom~!
+6410 Quase! Com um pouco mais de cebolinha, seria o máximo~.
+6411 ...Ponha mais, mais~.
+6412 Que decepção, ...não veio nada~.
+6413 Então, ...vou comer~.
+6414 Ooh! Isto é~...
+6415 Que bom~.
+6416 Ih, ih~.
+6417 No embalo da bebida, vou falar~.
+6418 Este cheiro incomoda...
+6419 Este cheiro... talvez incomode um pouqui~nho.
+6420 Este cheiro atiça a fome. Bom~.
+6421 O cheiro que atiça está só um pouqui~nho... fraco.
+6422 Não tem cheiro de lámen~.
+6423 Para mim, agora, é clima de picante~.
+6424 Este ardor passou um pouco do ponto~.
+6425 O sabor está meio forte~.
+6426 Oh! Com este ardor nota dez estou feliz~.
+6427 ...Parece um pouco doce~.
+6428 ...Está muito doce, este lámen~.
+6429 Meu gosto de caldo é~ o leve, mas~,
+6430 Meu gosto de caldo é~ o oleoso leve, mas~,
+6431 Meu gosto de caldo é~ o cremoso leve, mas~,
+6432 Meu gosto de caldo é~ o suave, mas~,
+6433 Meu gosto de caldo é~ o oleoso, mas~,
+6434 Meu gosto de caldo é~ o cremoso, mas~,
+6435 Meu gosto de caldo é~ o encorpado, mas~,
+6436 esta gosma eu dispenso~.
+6437 um caldo um pouco mais solto seria melhor~.
+6438 a gordura gruda, eu dispenso~.
+6439 um pouco mais limpo seria melhor~.
+6440 Hmm~..., que caldo no ponto~.
+6441 um pouco mais cremoso seria melhor~.
+6442 está ralo demais, falta algo~.
+6443 um pouco mais oleoso seria melhor~.
+6444 Hmmm~. Quero mais gordura~.
+6445 (sem gosto. erro. dashi = porco)
+6446 De dashi, eu gosto é de peixe~...
+6447 É o dashi sob medida para mim~. Brincadeirinha~~.
+6448 Este dashi... Hmm~, não sei~.
+6449 Encontrar um lámen tão maravilhoso! Aah~, o máximo~!
+6450 Aah~~, que delícia!
+6451 Uum~~. Bem... então, até~.
+6452 Eu espero muito pelo lámen do tio. Capriche mais~.
+6453 Uum~, é mesmo, né~.
+6454 Mas~,
+6455 Hmm~, será que eu falo~.
+6456 Opa, tio.
+6457 O gosto deste aqui é o lámen de sal, sem dúvida.
+6458 O gosto deste aqui é o lámen de missô, sem dúvida.
+6459 O gosto deste aqui é o lámen de shoyu, sem dúvida.
+6460 Poder comer este é uma felicidade.
+6461 Tsc, não tem? Que jeito.
+6462 Vamos, vamos, chegou.
+6463 (sem gosto. erro. cobertura = OK3)
+6464 (sem gosto. erro. cobertura = NG2)
+6465 (sem gosto. erro. cobertura = NG1)
+6466 (sem gosto. erro. cobertura = NG0)
+6467 Ah, que fome.
+6468 Opa! Isto! Irresistível, hein.
+6469 Hum, está bom.
+6470 ...Que desânimo...
+6471 Olha, este lámen, olha...
+6472 o cheiro fica no nariz.
+6473 o cheiro incomoda um pouco.
+6474 este cheiro faz a barriga roncar.
+6475 falta um pouco de cheiro.
+6476 não tem cheiro nenhum.
+6477 Eu gosto de coisa ardida...
+6478 Isto está meio ardido, não dá.
+6479 Acho que isto está um pouco picante.
+6480 O ardor no ponto abre o apetite.
+6481 Acho que está um pouco doce.
+6482 Está doce demais.
+6483 E o gosto deste aqui é o caldo leve.
+6484 E o gosto deste aqui é o caldo oleoso leve.
+6485 E o gosto deste aqui é o caldo cremoso leve.
+6486 E o gosto deste aqui é o caldo suave.
+6487 E o gosto deste aqui é o caldo oleoso.
+6488 E o gosto deste aqui é o caldo cremoso.
+6489 E o gosto deste aqui é o caldo encorpado.
+6490 Hmm, este. Grosso demais, não dá.
+6491 Hmm, este. Segurando um pouco a densidade, fica OK.
+6492 Hmm, este. Gordura demais, é pesado.
+6493 Hmm, este. Segurando um pouco a gordura, fica OK.
+6494 Hmm, este. Perfeito! Caldo bem do meu gosto.
+6495 Hmm, este. Um pouco mais encorpado, fica OK.
+6496 Hmm, este. Leve demais, não dá.
+6497 Hmm, este. Com um pouco mais de gordura, fica OK.
+6498 Hmm, este. Pouca gordura, falta algo.
+6499 O caldo... é dashi de tonkotsu.
+6500 O caldo... é dashi de peixe.
+6501 Eu gosto do jeito deste dashi.
+6502 Eu não sei, não, deste dashi...
+6503 Isto eu não dou conta de comer.
+6504 Foi um pouco mais do que o ideal.
+6505 Para mim é a quantidade ideal.
+6506 Faltou um pouco para o ideal.
+6507 Com tão pouco nem sinto que comi.
+6508 É luxo demais, perdi a vontade de comer!
+6509 Está um pouco luxuoso.
+6510 Para mim, o melhor é não ser luxuoso!!
+6511 Um pouco mais de luxo seria bom.
+6512 Por favor, esta cobertura está triste demais.
+6513 Obrigado! Estava ótimo! Hoje vou ter o melhor sonho!
+6514 Este era de respeito. Então, até.
+6515 Hum. Então, até qualquer dia.
+6516 Queria que ao menos o lámen me fizesse sonhar. Snif...

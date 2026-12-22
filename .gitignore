@@ -1,0 +1,12 @@
+ROM/
+Edicoes/
+*.bin
+*.cue
+*.iso
+*.chd
+*.zip
+*.7z
+__pycache__/
+# roteiro japonês extraído da ROM: gere com Ferramentas/extrair.py
+Textos/original.json
+Textos/exe_original.txt

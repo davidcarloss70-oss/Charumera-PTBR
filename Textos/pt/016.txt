@@ -1,0 +1,289 @@
+4408 ...Eu estarei sempre esperando. Se mudar de ideia, venha.
+4409 Aconteceu alguma coisa, mestre?
+4410 S-sim, seja bem-vindo.
+4411 Desculpe, há pouco esqueci uma bolsa aqui...
+4412 Ah! Será que é esta?
+4413 É, esta mesma. Obrigado...
+4414 ...Que sujeito com um ar suspeito.
+4415 Foi no dia seguinte.
+4416 Falando nisso... coroa, soube?
+4417 Ontem à noite... parece que um ladrão entrou na casa do velho Kinzo.
+4418 Não, não levaram nada de valor.
+4419 Dizem que roubaram uns documentos importantes, ou coisa assim, com bolsa e tudo.
+4420 Puxa, que perigo, documentos com bolsa e tudo...
+4421 !...M-mestre! S-será que a de ontem!...
+4422 E-enfim, vamos até o Kinzo!
+4423 O q-que foi!? Que afobação é essa?
+4424 Haa, haa... Estávamos procurando o Kinzo.
+4425 Hum?... O quê?
+4426 É s-sobre o... ladrão de ontem!
+4427 O q-quê?
+4428 O tio e Ippei contaram em detalhes o que acontecera na véspera.
+4429 ...Hum, de fato essa bolsa parece muito a que estava comigo.
+4430 E a hora em que parou no carrinho, trinta minutos depois da hora provável do crime... Bate certinho.
+4431 D-desculpe. A gente não sabia de nada, mas entregou os documentos importantes ao ladrão...
+4432 Não, não. A culpa não é de vocês.
+4433 Só de olhar não tinha como saber que era roubada.
+4434 Pelo contrário, agradeço. Graças a vocês temos um testemunho importante sobre o criminoso.
+4435 Eu vou achar o criminoso, sem falta!
+4436 Ahhh...
+4437 Logo agora que estávamos lutando para montar a nossa loja...
+4438 Já não dá nem para pensar nisso.
+4439 E-ei, do lámen!
+4440 ...N-não, deixe, não é nada.
+4441 Sério, não se preocupem com o ladrão. Até mais.
+4442 ?... O que será que houve?
+4443 ...É. Era mesmo algo importante.
+4444 O Kinzo estava meio abatido...
+4445 Sim! Eu também estava pensando a mesma coisa!
+4446 Vamos investigar um pouco o ladrão e ajudar o seu guarda!
+4447 Um homem de preto... Agora que diz, acho que vi.
+4448 Foi anteontem, naquela viela, antes de abrir a loja.
+4449 Eu estava ocupada, não dei muita atenção.
+4450 Homem de preto? Ah, aquele sujeito, né.
+4451 Sábado passado ficou esperando alguém perto da minha casa, né.
+4452 Os fregueses pensaram que era um tarado e ficaram com medo, né.
+4453 Vi, sim, vi, esse homem de preto!
+4454 Há uns quatro dias, ficou um tempão na cabine debaixo do viaduto, ao telefone.
+4455 É que naquele dia por acaso montei ali.
+4456 Homem de preto... será aquele?
+4457 Há dois dias havia um bêbado enchendo na rotatória.
+4458 Era um vexame, joguei água e botei para correr.
+4459 Hum... homem de preto, aru?
+4460 Bem, pode não ser, aru.
+4461 Ontem um homem assim me perguntou onde era o banheiro na loja de departamentos, aru.
+4462 Homem de preto?... Não vi, não.
+4463 Da próxima vez presto atenção.
+4464 Hum... vi, sim, esse homem.
+4465 Foi ontem... ao voltar de comer o lámen do tio, cruzei com ele.
+4466 Um homem todo de preto? Ah, já vi.
+4467 Eu ia levar verduras à "Tamaya", ajudando a minha mãe.
+4468 Levava uma câmera pendurada. Turista?
+4469 O tio e Ippei perguntaram pelo homem de preto em vários lugares...
+4470 Ahh... mestre. No fim não houve pista...
+4471 Ué? Ali... está um alvoroço.
+4472 M-m-m-mestre!! É aquele homem!
+4473 E-ei! E-espereee!
+4474 Pronto... apanhei!
+4475 C-conseguiu, seu guarda!
+4476 Agora só falta saber o destino dos documentos...
+4477 E-esperem um pouco. Q-que documentos?
+4478 Não se faça de desentendido!
+4479 O conteúdo dessa bolsa que você roubou da Imobiliária Yokotori!
+4480 Hã?... É e-engano. E-eu, roubar, que isso...
+4481 Esta bolsa é minha!
+4482 S-se quiser, olhe dentro da bolsa!
+4483 Hum... pois o que está na bolsa... u-ué?
+4484 Câmera, fotos, mapa... n-não há documentos.
+4485 Onde escondeu os documentos!?
+4486 J-já disse que nunca tive!
+4487 E-eeei! E-esperem!!
+4488 K-Kinzo? O que houve?
+4489 Haa, haa, haa... S-seu guarda, espere.
+4490 E-esse aí... não é ladrão.
+4491 C-como assim?
+4492 D-desculpem. É que, sabem...
+4493 Eu tinha certeza de que o ladrão levara...
+4494 mas na verdade esqueci de guardar esta bolsa no cofre.
+4495 E-então...
+4496 H-hum! Essa do ladrão foi engano meu.
+4497 N-não pode ser!
+4498 Perdão! Perdão meeesmo!! ...Sim?
+4499 E-então, este senhor...
+4500 ...Eu sou de uma agência de investigação de Naruto Leste.
+4501 Naruto Leste? E por que alguém de uma agência do bairro vizinho?
+4502 Na verdade... a pedido do dono de uma casa de lámen que vai abrir em Naruto Leste...
+4503 eu investigava em segredo as famosas casas de lámen do bairro Naruto.
+4504 ...Era mesmo uma investigação secreta... mas não esperava ser tratado como ladrão...
+4505 M-mil desculpas!! O engano foi meu!
+4506 Kinzo e o seu guarda só faziam se curvar, pedindo desculpas.
+4507 Mas... escute, Kinzo.
+4508 Que documentos eram esses, para tanto alvoroço?
+4509 Hum?... Guhaguhaguha... Ah, querem saber?
+4510 Hum... acho que já está na hora.
+4511 Hã? D-do quê?
+4512 Depois passo lá. Temos de conversar.
+4513 Hã?... S-sim.
+4514 O tio e Ippei não faziam ideia do que se tratava.
+4515 ...Tio, dê uma olhada nisto.
+4516 O que Kinzo mostrou aos dois foi uma planta.
+4517 Isto é... a planta de uma casa de lámen?
+4518 Guhaguhaguha... É, isso mesmo.
+4519 Que casa boa... Pequena, mas parece muito aconchegante.
+4520 Puxa, a cozinha também parece prática.
+4521 O tio e Ippei olhavam a planta com os olhos brilhando.
+4522 Kinzo, de que casa é esta planta?
+4523 Será que o Kinzo vai abrir uma casa de lámen?
+4524 Guhaguhaguha... Que conversa. É a planta da casa de vocês.
+4525 H-hein?
+4526 Olhem a planta outra vez, direito.
+4527 É a planta para reformar a casa do tio... e fazer dela uma loja.
+4528 Guhaguhaguha... E então, surpresos?
+4529 É-é... isso... a-assim, de r-repente...
+4530 Na verdade eu pensava nisso há tempo.
+4531 Queria que vocês tivessem uma casa de verdade.
+4532 Nisso o Koishiya me contou.
+4533 Que vocês também estavam com essa vontade, então mandei preparar depressa.
+4534 M-mas... não temos dinheiro para uma casa assim!
+4535 Guhaha, pague quando subir na vida. Por ora eu adianto.
+4536 S-sim, mas...
+4537 Escute, tio... deve ter se assustado, assim de repente, mas é o sentimento de todos nós do bairro.
+4538 Todos devem muito a você. Queremos retribuir um pouco!
+4539 Pode parecer imposição, mas... não quer aceitar?
+4540 Hum... muito bem! Eu sabia que você ia aceitar.
+4541 M-mestreee! V-vamos mesmo ter!
+4542 A n-nossa loja!
+4543 Beleza, hoje é a comemoração adiantada! Vou chamar todos os fregueses! Vamos festejar!
+4544 O lugar... que tal o Gokuraku Hanten?
+4545 É por minha conta! Vamos festejar à vontade!
+4546 Naquela noite... os fregueses fiéis do carrinho do tio se reuniram no Gokuraku Hanten.
+4547 Todos esperavam com alegria o tio abrir a loja.
+4548 Mas...
+4549 M-mestre... o mestre também está pensando no carrinho...
+4550 Mestre... o mestre deve continuar com o carrinho!
+4551 O que combina mais com o mestre... é o carrinho!
+4552 D-da loja... d-d-da loja...
+4553 eu dou um jeito!! ...Sem muita confiança.
+4554 Fo, fo, fo... Disse bem.
+4555 S-senhor antiquário...
+4556 Patrão, não é preciso escolher entre o carrinho e a loja, é?
+4557 Se tem apego aos dois, faça os dois.
+4558 Afinal, o patrão tem um discípulo de confiança.
+4559 Bem, o Ippei é meio de pouca confiança...
+4560 Mas para isso estamos nós, fregueses, cuidando dele.
+4561 ...J-Jin também...
+4562 Que tal? Deixe a loja por ora com o Ippei, e o patrão continua no carrinho...
+4563 M-mestre, e-eu... e-eu não sei até onde consigo...
+4564 mas como discípulo número um, para não manchar o sabor do mestre, vou dar a vida!
+4565 M-mestre, então... vai continuar com o carrinho!
+4566 A decisão do tio logo chegou aos fregueses reunidos.
+4567 A loja nova do tio, e poder reencontrar o carrinho dele.
+4568 Com as duas boas notícias, a festa não tinha fim.
+4569 E enfim a loja nova do tio ficou pronta.
+4570 A partir de hoje, ela fica aos cuidados de Ippei.
+4571 ...M-mestre, e-entendi. E-eu vou me esforçar!
+4572 M-mestre!
+4573 A contagem de tigelas que eu fizer vale como a do mestre!
+4574 Vamos ficar separados...
+4575 mas o alvo é o mesmo: "o melhor lámen do Japão"!
+4576 O tio acenou firme para Ippei e saiu puxando o carrinho.
+4577 E assim começou o novo desafio do tio e de Ippei rumo ao "melhor lámen do Japão".
+4578 Opa, é você o dono do carrinho que anda fazendo nome. Vamos, dê uma olhada!
+4579 Hoje que tal isto?
+4580 O tio da charamela conseguiu "acelga".
+4581 A minha "acelga" tem uma crocância irresistível!
+4582 O lema das minhas verduras é sempre o frescor!
+4583 Então, tio, força e aprimore-se!
+4584 Opa, tio. A sua loja anda bem falada.
+4585 O tio da charamela conseguiu "broto de nabo".
+4586 O meu "broto de nabo" é fresco, o picante é pura leveza!
+4587 O tio da charamela conseguiu "gengibre".
+4588 "Gengibre" serve de tempero e tira cheiro forte, é prático!
+4589 O tio da charamela conseguiu "espinafre".
+4590 "Espinafre" tem muito ferro! Meu filho come e vive cheio de energia!
+4591 Opa, tio. Virou celebridade. A sua loja está famosa.
+4592 O tio da charamela conseguiu "chingensai".
+4593 "Chingensai" combina com comida chinesa! Use no lámen!
+4595 Opa, bom trabalho de sempre! Cuide da saúde!
+4597 Use as minhas verduras e capriche.
+4598 Ora, é você o dono do carrinho de lámen? Venha dar uma olhada!
+4599 Olhe, hoje chegou coisa boa!
+4600 O tio da charamela conseguiu "toucinho de porco".
+4601 O meu "toucinho" não é melado, no caldo é o máximo!
+4602 Na minha carne só há o melhor, é tudo gostoso!
+4603 Então, tio, força!
+4604 Olhe, a sua loja anda bem falada. Será que é graças a mim?
+4605 O tio da charamela conseguiu "cabeça e pé de porco".
+4606 "Cabeça e pé de porco" valem pelo conteúdo, não pela cara! A gelatina faz bem.
+4607 O tio da charamela conseguiu "osso bovino".
+4608 Este "osso bovino" é feioso, mas dá um ótimo caldo!
+4609 O tio da charamela conseguiu "carne magra bovina".
+4610 Para sentir o gosto da carne, tem de usar ao menos "carne magra bovina"!
+4611 O tio da charamela conseguiu "tendão bovino".
+4612 "Tendão bovino" dá o melhor caldo! É um pouco luxo.
+4613 Ora, ora, firme no trabalho! Cuide da saúde!
+4614 Fico feliz que sempre use a minha carne! Então, força!
+4615 Opa, é você o da casa de lámen nova? Olhe com calma!
+4616 Vamos, hoje chegou coisa fresquinha!
+4617 O tio da charamela conseguiu "camarãozinho".
+4618 Este "camarãozinho" é cheio e meio transparente, né? Prova de frescor!
+4619 O meu peixe é sempre fresco! Volte sempre!
+4620 O tio também, força!
+4621 Opa, soube que o tio anda famoso? Use bastante o meu peixe.
+4622 O tio da charamela conseguiu "amêijoas".
+4623 Estas "amêijoas" estão bem fechadas, né? Prova de frescor!
+4624 O tio da charamela conseguiu "vieira".
+4625 Que tal a firmeza desta "vieira"? Prova de frescor!
+4626 O tio da charamela conseguiu "ikura".
+4627 Boa "ikura", né? O segredo é o salmão fresco e o ponto das ovas.
+4628 Opa, o tio agora é celebridade. Fico até contente.
+4629 O tio da charamela conseguiu "siri".
+4630 Bom "siri", né? Casco sujo e peso na mão são prova de frescor!
+4631 Opa, o tio está bem-disposto! Cuide da saúde!
+4632 Peixe é difícil de usar no lámen, mas use de vez em quando!
+4633 Ultimamente ouço falar de você. Parece que está se esforçando.
+4634 Hã, este? Bom olho. É obra do meu irmão.
+4635 O tio da charamela conseguiu "tigela branca".
+4636 Que alegria alguém ver o valor disto. Está bem, leve.
+4637 Vou contar ao meu irmão: houve quem entendesse as louças dele.
+4638 Então, do lámen. Força!
+4639 Está usando aquela tigela? Vá firme, passo a passo.
+4640 Ah, é você? O meu irmão contou. Um esquisito que gostou das minhas louças.
+4641 Veio até aqui. Não é bem uma lembrança, mas fique com isto.
+4642 O tio da charamela conseguiu "tigela de luxo".
+4643 Coisa que um velho fez para passar o tempo. Não precisa forçar o uso.
+4644 Se usar, use com cuidado. Louça, quanto mais se usa, mais se ajeita na mão.
+4645 Então, do lámen, cuide da saúde.
+4647 Está usando aquela tigela? Vá firme, passo a passo.
+4649 Cara nova. Se é só para olhar, dispenso.
+4650 Oh, este? Você tem bom olho.
+4651 O tio da charamela conseguiu "queijo fatiado".
+4652 "Queijo fatiado" é fácil de comer. Tem muito cálcio, faz bem.
+4653 Os meus produtos são de primeira. O seu lámen vai ficar gostoso.
+4654 Então, força.
+4655 Soube. Dizem que anda bem falado. Muito bom.
+4656 O tio da charamela conseguiu "milho".
+4657 "Milho" como cobertura dá um toque, fica ótimo.
+4658 O tio da charamela conseguiu "alface-crespa".
+4659 "Alface-crespa" alegra os olhos e tem boa crocância.
+4660 O tio da charamela conseguiu "repolho".
+4661 Este "repolho" é doce até o talo. E o preço é bom.
+4662 ...Você evoluiu. Continue firme.
+4663 O tio da charamela conseguiu "leite L".
+4664 "Leite L" é ingrediente pau para toda obra: na comida ou puro.
+4665 Opa, está bem-disposto. Sempre puxando o carrinho, que trabalheira.
+4666 Está usando os meus produtos. Força.
+4667 Muito prazer. Diz que o senhor puxa um carrinho, né.
+4668 Se quisé, não qué usá isto?
+4669 O tio da charamela conseguiu "ervilha-torta".
+4670 O verde da "ervilha-torta" enfeita o lámen e abre o apetite.
+4671 Os meus ingredientes são os melhores, trate com carinho.
+4672 É... quando o senhor evoluir mais, venha me ver.
+4673 Diz que o senhor evoluiu de novo. Tava achando que logo vinha.
+4674 O tio da charamela conseguiu "cebolinha asatsuki".
+4675 "Cebolinha asatsuki" é bonita e, comendo, dá energia.
+4676 O tio da charamela conseguiu "inhame ralado".
+4677 "Inhame ralado" dá vigor e enche, dois coelhos de uma vez.
+4678 O tio da charamela conseguiu "frango em tiras".
+4679 "Frango em tiras" é farto e dá gosto de mastigar.
+4680 O senhor evoluiu, hein. Continue firme.
+4681 Opa, tudo bem? Outro dia me sirva um lámen gostoso!
+4682 O senhor já não precisa da nossa ajuda. É um dono de lámen feito.
+4683 Opa, é você o do carrinho de lámen? Olhe com calma.
+4684 Vejamos, hoje que tal isto?
+4685 O tio da charamela conseguiu "lascas de cavala".
+4686 As minhas "lascas de cavala" têm sabor profundo, de primeira!
+4687 Só trabalho com o melhor. É o meu capricho.
+4688 Até. Não estrague a saúde!
+4689 Ei, andam falando bem. Graças aos meus produtos? Hahaha.
+4690 O tio da charamela conseguiu "lascas de carapau".
+4691 As minhas "lascas de carapau" são gordurosas, um espetáculo!
+4692 O tio da charamela conseguiu "wakame".
+4693 O meu "wakame" tem cor e sabor fortes, é do melhor!
+4694 O tio da charamela conseguiu "shiitake seco".
+4695 O meu "shiitake seco" é de chapéu largo e carnudo, de primeira!
+4696 O tio da charamela conseguiu "alho".
+4697 O meu "alho" vai com carne, peixe, o que for, é um craque!
+4698 Ora, ora, soube que está indo bem! Danado, hein!
+4699 Obrigado por sempre preferir a casa. O tio também, força.
+4700 Opa, que tal ficou o "lámen dos monges"?

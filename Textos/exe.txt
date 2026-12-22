@@ -1,0 +1,267 @@
+ba8 Ｊｏｉａ
+4e894 Lámen de Iniciante
+4ad06 Você ainda não tem.
+476a4 Tigela comum
+476b6 Tigela em cone. É a mais usada.
+476fc Tigela branca
+4770e Forma de cumbuca. Parece caber mais.
+47754 Tigela preta
+47766 Ar de luxo. Realça caldo branco ou amarelo.
+477ac Tigela de luxo
+477be Azul que realça as cores da cobertura.
+478b4 Fino liso
+478c6 Firme ao morder. Vai com caldo leve.
+4790c Fino ondulado
+4791e É o que mais agarra o caldo. Leveza.
+47964 Médio-fino liso
+47976 Elástico e firme. Agarra bem o caldo.
+479bc Médio-fino ond.
+479ce O mais usado. Brilha se o caldo combina.
+47a14 Médio-grosso
+47a26 Firme. Combina com caldo encorpado.
+47a6c Chato médio
+47a7e Muito firme. Agarra bem o caldo.
+47ac4 Médio com ovo
+47ad6 Amarelo e nutritivo. Pede caldo forte.
+47b1c Grosso liso
+47b2e Elástico. Para caldo bem pesado.
+47cd4 Molho de sal
+47ce6 Sal com kombu, peixe seco e shoyu.
+47d2c Missô vermelho
+47d3e Sabor marcante, mais salgado que o branco.
+47d84 Missô branco
+47d96 Aroma de missô, pouco sal, um tanto doce.
+47ddc Missô misto
+47dee Vermelho e branco na medida. Bem doce.
+47e34 Molho gergelim
+47e46 Pasta de gergelim e missô. Tantanmen.
+47e8c Shoyu claro
+47e9e Cor e cheiro leves. Valoriza o sabor.
+47ee4 Shoyu escuro
+47ef6 O shoyu clássico. Bom aroma e sabor.
+47f3c Shoyu tamari
+47f4e Só de soja. Muito sabor, bem forte.
+47f94 Molho espesso
+47fa6 Engrossado com amido de batata.
+47fec Molho secreto
+47ffe O molho supremo. Fórmula secreta!
+480f4 Pimenta-do-reino
+48106 Ardor suave. Realça o shoyu.
+4814c Realçador
+4815e Tempero químico comum. Amarra o sabor.
+481a4 Óleo gergelim
+481b6 Ótimo com carnes e frutos do mar.
+481fc Molho de peixe
+4820e Shoyu de peixe. Casa com peixe seco.
+48254 Doubanjiang
+48266 Pasta de pimenta de Sichuan. Clássico.
+482ac 5 especiarias
+482be Mistura de temperos comum na China.
+48304 Óleo de frango
+48316 Gordura de frango curada com ervas.
+4835c Óleo de cebola
+4836e Banha com cebolinha e gengibre.
+483b4 Extr. tartaruga
+483c6 Sangue de tartaruga. Dá muito vigor.
+4840c Alho ralado
+4841e Ajuda a digestão e tira o ranço.
+485c4 Carcaça frango
+485d6 Só os ossos. Dashi leve e fino.
+4861c Frango inteiro
+4862e Com a carne: sabor de gordura limpo.
+48674 Pé e cabeça fr.
+48686 Gelatinoso. Em excesso turva o caldo.
+486cc Joelho de porco
+486de Fêmur de porco. O tutano dá corpo.
+48724 Joelho branco
+48736 Fervido tampado até a gelatina ligar.
+4877c Toucinho porco
+4878e Gorduroso: dá força ao sabor.
+487d4 Presunto chinês
+487e6 Dashi fino, mas ingrediente caro.
+4882c Pé/cabeça porco
+4883e Dashi forte, mas o cheiro incomoda.
+48884 Osso bovino
+48896 Sabor forte e aroma elegante.
+488dc Carne bovina
+488ee Tipo consomê. Fino e suave.
+48934 Tendão bovino
+48946 Gelatinoso: dashi denso e encorpado.
+4898c Leite L
+4899e Leite direto da fazenda. Bom até puro.
+489e4 Bonito seco
+489f6 Essencial para um lámen leve com caráter.
+48a3c Lascas de cavala
+48a4e Dashi forte de peixe. Usado em sobá.
+48a94 Lascas carapau
+48aa6 Mais corpo que o bonito. Vai no missô.
+48aec Niboshi
+48afe Sabor robusto, aroma muito limpo.
+48b44 Lascas de atum
+48b56 Atum jovem raspado. Leve e fino.
+48b9c Kombu
+48bae Combina com o tonkotsu branco.
+48bf4 Amêijoas
+48c06 Nutritivas. Deixam um gosto salgado.
+48c4c Vieira seca
+48c5e Sabor limpo, com corpo profundo.
+48ca4 Alho-poró
+48cb6 Tira o cheiro de carne. É barato.
+48cfc Cebola
+48d0e Vai inteira, para não desmanchar.
+48d54 Cenoura
+48d66 Vitamina A, bom para a vista. Tira acidez.
+48dac Acelga
+48dbe Sabor leve. Serve para vários pratos.
+48e04 Repolho
+48e16 Dá doçura natural. Cru também é bom.
+48e5c Shiitake seco
+48e6e Ótimo para realçar os outros dashis.
+48eb4 Alho
+48ec6 Na medida, deixa um aroma suave.
+48f0c Gengibre
+48f1e Tira o ranço e dá um bom cheiro.
+48f64 Yuzu
+48f76 Corta a gordura e firma o sabor.
+48fbc Maçã
+48fce Aroma fresco, acidez e poucas calorias.
+49014 Banha
+49026 Gordura de porco. Mais fácil de dosar.
+4906c Caldo legumes
+4907e Broto de feijão salteado na banha.
+49224 Cebolinha picada
+49236 Posta por cima. O tempero básico.
+4927c Nori picado
+4928e Salpicado por cima. Ótimo aroma.
+492d4 Gengibre verm.
+492e6 Tira o ranço. Clássico de Kyushu.
+4932c Alho tostado
+4933e Fatias fritas. Tiram o ranço, aroma bom.
+49384 Ameixa conserva
+49396 Azeda: dá água na boca e apetite.
+493dc Asatsuki em cima
+493ee O verde vivo dá um belo toque.
+494e4 Meio ovo cozido
+494f6 Curtido em shoyu e frango moído.
+4953c Duas metades
+4954e Um ovo inteiro, fácil de comer.
+49594 Naruto
+495a6 Clássico de Tóquio. Branco com espiral.
+495ec Manteiga
+495fe Manteiga pura de leite de vaca.
+49644 Chashu de lombo
+49656 Pouca gordura. Para caldo leve.
+4969c Chashu barriga
+496ae Gorduroso. Encara caldo forte.
+496f4 Folha de nori
+49706 Aroma de mar. Não desmancha no caldo.
+4974c Queijo fatiado
+4975e Laticínio nutritivo. Vai com caldo forte.
+497a4 Miúdos de boi
+497b6 Têm cheiro, mas um sabor único.
+497fc Cebolinha tiras
+4980e Cebolinha em tiras. Bonita e crocante.
+49854 Menma
+49866 Broto de bambu. Textura irresistível.
+498ac Broto de feijão
+498be Crocante, gostoso de mastigar.
+49904 Milho
+49916 Estoura na boca com um sabor doce.
+4995c Espinafre
+4996e Rei das verduras: cor e nutrição.
+499b4 Orelha-de-pau
+499c6 Crocante, rica em fibra, zero caloria.
+49a0c Kimchi
+49a1e Conserva picante e azeda.
+49a64 Broto de nabo
+49a76 Picante e crocante. Refrescante.
+49abc Ervilha-torta
+49ace Dá um verde a um lámen apagado.
+49b14 Camarãozinho
+49b26 Pequeno, mas bem carnudo.
+49b6c Wakame
+49b7e Sabor de alga. Saudável e leve.
+49bc4 Ikura
+49bd6 Ova de salmão. Textura sem igual.
+49ccc Ovo frito
+49cde Gema mole. Depois endurece.
+49d24 Muito lombo
+49d36 Um montão de chashu de lombo.
+49d7c Frango em tiras
+49d8e Frango novo cozido. Usa-se no frio.
+49dd4 Chashu derretido
+49de6 Chashu de pernil que derrete na boca.
+49e2c Porco cozido
+49e3e Sem excesso de gordura. Macio e suculento.
+49e84 Mentaiko
+49e96 Ardidinho gostoso que abre o apetite.
+49edc Natto
+49eee Pegajoso e cheiroso, mas nutritivo.
+49f34 Inhame ralado
+49f46 Leve. Bom para variar o paladar.
+49f8c Matsutake
+49f9e Cogumelo perfumado. Puro luxo.
+49fe4 Ceboli. rodelas
+49ff6 Corte maior. A cebolinha aparece mais.
+4a03c Chingensai
+4a04e Verde bonito e nutritivo. Meio caro.
+4a094 Confeito choco
+4a0a6 Bolinhas coloridas de chocolate. Original.
+4a1f4 Muita barriga
+4a206 Tigela coberta de chashu. Muita fartura.
+4a24c Muito porco coz.
+4a25e Derrete na boca, macio e adocicado.
+4a2a4 Kamaboko
+4a2b6 Sabor de peixe. Comum em Wakayama.
+4a2fc Muita cebolinha
+4a30e Cebolinha em monte, para impactar.
+4a354 Muitas tiras
+4a366 Tiras picantes com gergelim e pimenta.
+4a3ac Muito broto
+4a3be Deixa leve mesmo um caldo forte.
+4a404 Lagosta
+4a416 Aparece demais. E é cara, claro.
+4a45c Paiko
+4a46e Lombo de porco temperado e frito.
+4a4b4 Enguia grelhada
+4a4c6 Dá trabalho e é cara, mas revigora.
+4a50c Barbatana
+4a51e Macia e crocante, de dar água na boca.
+4a564 Chop suey
+4a576 Legumes, ovo de codorna e camarão.
+4a5bc Creme de cozido
+4a5ce Ensopado branco cremoso.
+4a614 Curry
+4a626 O curry que todos amam, para lámen.
+4a66c Mapo tofu
+4a67e Prato chinês. Tofu picante e cremoso.
+4a6c4 Carne grelhada
+4a6d6 Carne, repolho e nirá salteados.
+4a71c Siri
+4a72e O recheio do siri se mistura ao caldo.
+4a774 Tofu frito
+4a786 Fatia grande. Combina com missô.
+4a7cc Carne moída
+4a7de Carne moída bem temperada.
+4a824 Legumes saltead.
+4a836 Repolho, cenoura e broto salteados.
+4a87c Barra choco
+4a88e Um leve aroma doce de cacau.
+4a984 Colar de lombo
+4a996 Lombo disposto na borda da tigela.
+4a9dc Asatsuki boiando
+4a9ee Cebolinha fina boiando no caldo.
+4aa34 Ceboli. boiando
+4aa46 O tempero mais clássico contra ranço.
+4aa8c Colar de nori
+4aa9e Na borda, para o nori não amolecer.
+4aae4 Gergelim
+4aaf6 Cheiroso, saudável e com muito cálcio.
+4ab3c Wonton
+4ab4e Massa macia com camarão ou siri dentro.
+4ab94 Folha de ouro
+4aba6 Salpicada de ouro. Luxo sem igual.
+4abec Tofu
+4abfe Tofu em cubos. Nutrição equilibrada.
+4ac44 Colar de alface
+4ac56 De época no outono. Fresca e crocante.

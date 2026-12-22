@@ -1,0 +1,220 @@
+200 ...O quê, não sabem.
+201 Eu também queria um bocado. Se descobrirem onde está, me contem.
+202 ...Ainda está aberto, aru? Vou comer um pouquinho, aru.
+203 A "Charamela Lendária"?! Encontraram, aru?!
+204 ...O quê, não sabem.
+205 Eu também quero muito, aru. Com ela eu venço a dona Baika, né.
+206 Boa noite, posso?
+207 Hã?! A "Charamela Lendária"?!
+208 Você conhece?
+209 ...Não conheço nadinha. O que será isso, aru?
+210 ...Ploft. Desse jeito não dá.
+211 Naquela noite...
+212 ...Mas onde será que está a tal "Charamela Lendária"?
+213 Ora... Mas, patrão, você precisa mesmo de uma coisa dessas?
+214 Claro! Todo mundo fica com vontade de comer lámen! Usando, as vendas dobram!
+215 Opa, trabalhando, hein.
+216 Ah, Jin, seja bem-vindo!
+217 O que houve? Que cara mais séria.
+218 É a "Charamela Lendária".
+219 Ah, ouvi o pessoal falando. Dizem que você anda procurando, coroa. Mas existe mesmo uma coisa tão prática?
+220 Essa história é tão furada quanto as previsões da vó Umeyo.
+221 Me chamaram?
+222 Ui, que susto!
+223 D-de onde você saiu? Não se pode bobear com essa velha.
+224 Disse alguma coisa?
+225 Nada, não.
+226 Já ouvi. Parece que você procura uma coisa. Deixe que eu leio a sorte para você.
+227 Posso acertar, posso errar... Háááá!! Hum! Vejam só!
+228 E-e então?
+229 Essa tal "Charamela Lendária"...
+230 A "Charamela Lendária"...
+231 está aqui neste bairro, é o que diz.
+232 Quêê?! Neste bairro?!
+233 Sim! E há uma pista bem pertinho!
+234 ...Sério? Isso tem cara de lorota.
+235 Como é, não acredita? Que falta de respeito. Os jovens de hoje são assim. Com licença, vou indo...
+236 ...Ué? Foi embora.
+237 Lá vem a vó Umeyo com as histórias dela.
+238 Ora... Pode ser que esteja mais perto do que se imagina.
+239 ...Ah, velhinho, que piada forte.
+240 Pois é. Se fosse assim, ninguém teria trabalho.
+241 Ho, ho, ho. Se ainda ficarem curiosos, passem na minha loja depois. Coisa velha eu tenho de sobra...
+242 O tio ficou intrigado com as palavras do antiquário. Sentiu que precisava ir visitá-lo.
+243 I-isto é...?! Que coisa!
+244 O que foi?
+245 A-as peças desta loja de antiguidades! Todas elas são raridades!
+246 Sério? Esse monte de tralha?
+247 Ho, ho, ho.
+248 O valor das coisas está em quem as procura. Se o dono acha preciosa, preciosa é. E o contrário também.
+249 Hã? O que está dizendo? Então quer dizer que...
+250 Não, o meu olho não se engana!
+251 Se tem coisas tão incríveis, pode ter até a "Charamela Lendária". Né, mestre?
+252 Ora, do que estão falando? Ho, ho, ho...
+253 Essa tal "Charamela Lendária"... você a quer de verdade?
+254 Hum... Então dedique-se. Assim, um dia ela há de chegar às suas mãos.
+255 Vou lhe dar isto. Não é a "Charamela Lendária".
+256 O antiquário entregou ao tio uma "tigela preta".
+257 Estude um pouco todo dia...
+258 Não vem cliente, né?
+259 E aí, coroa, ainda aberto? Dizem que vem um tufão. Por hoje o negócio já era.
+260 Assim não dá para vender hoje. Vamos embora?
+261 O tufão mudou de rota e passou pelo mar. Mas, no dia seguinte...
+263 Hã?! O macarrão parou de chegar? E-e agora?
+264 Em todo caso, vamos até a fábrica de macarrão.
+265 Aconteceu alguma coisa?
+266 Se aconteceu!
+267 Pois é, aru! Uma coisa do arco da velha, aru!
+268 Estamos em apuros, né...
+269 A tempestade de ontem agitou o mar e o trigo do macarrão não está chegando.
+270 Por isso só vai dar para fazer um tiquinho de macarrão.
+271 Quêê?! Então não dá para fazer lámen!
+272 Por isso é que estamos em apuros.
+273 É de matar, está tudo uma bagunça.
+274 Não dá para todo mundo, né. Alguém vai ter que abrir mão.
+275 A minha loja não pode, aru! Loja de shopping não pode fechar, aru.
+276 A minha também não pode!
+277 Se eu fechar, também me complico, né! Os clientes estão esperando.
+278 Ei, ei, ei...
+279 Se eu não abrir a loja na hora certa, meus clientes ficam na mão.
+280 É, aru. Não é como um carrinho, aru.
+281 Abrir na hora que quer, onde quer... isso a gente não pode, né.
+282 Então... vamos pedir que o pessoal dos carrinhos abra mão.
+283 Ei, ei... esperem um pouco...
+284 É isso! Assim é injusto!
+285 Vamos! M-mestre, diga alguma coisa para eles!
+286 O tio ficou sem saber o que fazer. Ele não leva jeito para brigas.
+287 Ora, ora, que alvoroço é esse?
+288 É que... é assim, assado e tal...
+289 Hum... isso complica.
+290 A minha loja não cede de jeito nenhum!
+291 Isso, a minha também não!
+292 A minha também, aru!
+293 ...Por isso, pessoal...
+294 Está quase na hora de abrir, né! Não dá para enrolar!
+295 É mesmo! O macarrão vai ficar com a gente!
+296 Ah... levaram tudo...
+297 ...Que gente mais abusada.
+298 Que situação... Mas quem age à força um dia recebe o troco.
+299 Será mesmo...
+300 S-sem macarrão não há negócio. Por hoje já era!
+301 E aí! Muito movimento, hein.
+302 É mesmo. Hoje está uma correria!
+303 Claro. Hoje todas as outras casas estão fechadas.
+304 Quêê?! S-sério?
+305 A Baika, a Raimeiken e a Gokuraku fecharam todas de uma vez.
+306 O que será que houve com todos? Vamos lá depois?
+307 ...Ah, é o coroa do carrinho.
+308 A-aconteceu alguma coisa?
+309 Se aconteceu...
+310 O que será, hein?
+311 Poupe-me de carrinho na porta enquanto eu não posso atender.
+312 A fábrica diz que ainda não consegue fazer macarrão. O que eu tinha guardado também acabou... Que dureza.
+313 É o moço do carrinho, aru...
+314 Que apuro, aru. Acabou o macarrão, aru. Será que a fábrica não está fazendo mesmo, aru?
+315 Bem que eu imaginei.
+316 Se você vende aqui, eu me complico muito, aru.
+317 Ei, você!! Não venha aqui, atrapalha, né!
+318 Estou num sufoco! Sem macarrão não dá para vender, né. Que desgraça, né.
+319 Mestre... o que a gente faz?
+320 Anda, vai para lá!
+321 Desculpe, ainda não há macarrão. A farinha de trigo não chegou.
+322 Quêê?! C-como assim?!
+323 Pois é...
+324 E-então como é que chegou macarrão para nós?!
+325 Ah, patrão. Como vão os negócios?
+326 Ora, os outros donos de lámen? Mas que coisa...
+327 Pois é. O que será que está havendo?
+328 Ora... mas não é bom? Vocês dos carrinhos puderam trabalhar sem problema, não é?
+329 As outras casas ainda estão em apuros, mas ao menos vocês trabalham. Não é ótimo?
+330 B-bem... é verdade, mas...
+331 E aí, na ativa... Ahá, você também.
+332 Ouviu essa? As casas estão sem macarrão. Só para nós, os carrinhos, é que chega.
+333 Como assim?
+334 Parece que depois daquilo arranjaram macarrão às pressas para nós.
+335 Quêê?! Q-quem fez isso por nós?!
+336 "Certa pessoa" que protege os carrinhos de lámen. Tem um poder enorme sobre todo o ramo do lámen.
+337 E-existe alguém tão poderoso assim?!
+338 Na fábrica ainda não entra trigo. Mesmo assim, só nós, os carrinhos, conseguimos trabalhar.
+339 É incrível, mas... dá um medo.
+340 Graças a essa "certa pessoa" a gente trabalha. Para os carrinhos, é quase um deus.
+341 E-existe alguém tão assustador assim?!
+342 Sim, e parece que mora aqui no bairro. Então até mais. Você que se cuide.
+343 Neste bairro... Existe alguém assim?
+344 Nessa hora o tio se lembrou das palavras do antiquário.
+345 Os outros donos de lámen não tiveram sorte. Mas não dizem que quem planta colhe?
+346 Oh, que bom que veio. Hum? Quer alguma coisa comigo?
+347 O quê, eu sou o quê? O deus protetor dos carrinhos?
+348 Quê?! Sério, mestre?! Então o que aconteceu foi tudo obra deste senhor?!
+349 Bem que você percebeu...
+350 U-uaaaah.
+351 Ho, ho, ho. Não precisa ter tanto medo.
+352 Minha missão é proteger das sombras todos os carrinhos de lámen... Não vou devorar ninguém.
+353 E então, o que quer comigo?
+354 Como é?! Você fala sério?!
+355 Mandar macarrão não só aos carrinhos, mas às casas também? Não lhe agrada o meu jeito?
+356 M-mestre, peça desculpaaa.
+357 O tio não cedeu. Porque o jeito do antiquário estava errado.
+358 O tio disse: o lámen é para o cliente. Carrinho ou loja, tanto faz.
+359 Favorecer um lado só prejudica todos os clientes que amam lámen...
+360 M-mestreee. M-mesmo que seja assim...
+361 ..........
+362 ...Ho, ho, ho.
+363 Você é um homem interessante. ...Está bem. Farei como deseja.
+364 Ufa. Que bom, né, mestre.
+365 Mas essa sua firmeza... eu vou colocar à prova.
+366 U-uai...
+367 Faça um lámen. Ponha nele tudo o que tem e me satisfaça. O "melhor lámen do Japão"...
+368 "O melhor lámen do Japão"... O coração do tio balançou.
+369 M-mestre...
+370 E quando esse dia chegar...
+371 eu lhe darei a "Charamela Lendária" de que você falava.
+372 Isso mesmo... Sou o ancião das sombras que governa os carrinhos de lámen do país inteiro.
+373 Aguardarei com gosto.
+374 E aí, coroa. Ouviu? Voltou a chegar macarrão para as casas de lámen também.
+375 Então tudo voltou ao normal. Para mim tanto faz.
+376 Q-que bom. O antiquário cumpriu a promessa.
+377 O antiquário atendeu ao pedido do tio. Agora é a vez do tio cumprir a palavra.
+378 O tio decidiu: fazer um lámen que satisfaça o antiquário...
+379 fazer o "melhor lámen do Japão".
+380 E aí, como vão as coisas? Hoje eu trouxe um cliente.
+381 É o guarda do posto em frente à estação. Um conhecido meu.
+382 Não, Jin... Eu estou de serviço...
+383 Deixa de cerimônia. O lámen daqui é recomendado.
+384 Hum, de fato. Este lámen é bastante...
+385 Não é?
+386 E-então, com sua licença...
+387 Opa, chamada no rádio.
+388 O que é? ...O que houve?
+389 Um furto de bolsa no centro, perto da estação! Vou para o local imediatamente!
+390 Ei, e o lámen?
+391 Ai, que sujeito apressado...
+392 O tio estava atendendo quando o guarda chegou.
+393 Consegui prender o ladrão. Agora posso comer o lámen sossegado.
+394 Ah, seu guarda, que bom encontrar o senhor!
+395 Hã...?
+396 Quero ir ao templo perto do castelo Naruto, mas não sei o caminho...
+397 Poderia me guiar, por favor?
+398 Bem, é que...
+399 ...Há algum inconveniente?
+400 N-não, eu a acompanho!
+401 Muito obrigada. Ajuda muito.
+402 Passo aqui de novo mais tarde!
+403 Ah! Procurei bastante.
+404 É que, na verdade, sou louco por lámen...
+405 Nisso, ouviu-se uma voz de mulher do lado de fora.
+406 C-com licença...
+407 Hum?
+408 O-o que houve?
+409 De repente comecei a ter as dores do parto ali...
+410 Ih, isso é sério! Preciso levá-la já ao hospital!
+411 Ai, que dor...
+412 Aguente firme. Vou chamar uma ambulância agora mesmo!
+413 O tio estava atendendo quando o guarda voltou.
+414 Ei, tio! O bebê nasceu bem!
+415 Puxa, que alívio.
+416 Agora eu finalmente vou comer o seu lámen!
+417 Eu não aguento mais!
+418 O-o quê?
+419 De fora do carrinho vieram vozes.
+420 O que foi? ...Acidente?

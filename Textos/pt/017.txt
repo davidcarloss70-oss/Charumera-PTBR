@@ -1,0 +1,272 @@
+4701 ...Hahaha, é bem coisa do monge.
+4702 Precisa de tofu? Claro, claro. Leve.
+4703 O tio da charamela conseguiu "tofu".
+4704 No meu "tofu" o coalho é outro, por isso o sabor é bom. Experimente.
+4705 Deve haver momentos duros, mas não desanime, força.
+4706 Então até, cuide da saúde.
+4707 Ultimamente você também virou celebridade. Fico até contente.
+4708 Se quiser, leve isto.
+4709 O tio da charamela conseguiu "tofu frito".
+4710 O meu "tofu frito" é gostoso! Afinal, o tofu é bom.
+4711 Deve haver momentos duros, mas não desanime, força.
+4712 O tio da charamela conseguiu "mapo tofu".
+4713 É o "mapo tofu" da minha patroa. É sobra, mas leve e coma.
+4714 O tio da charamela conseguiu "molho chop suey".
+4715 É um "molho chop suey" que a patroa fez, leve para beliscar.
+4716 Sempre firme, hein. Estou torcendo!
+4717 A patroa também fica contente com a sua fama. Cuide bem da saúde.
+4718 Opa, já soube. Quer usar o meu macarrão?
+4719 Pelo que você é hoje, que tal usar este macarrão?
+4720 O tio da charamela conseguiu "macarrão fino liso".
+4721 A firmeza deste "fino liso" só a minha casa consegue.
+4722 Bom, faça um lámen à altura do meu macarrão.
+4723 Até. Quando evoluir, volte.
+4724 Wahaha, parece que anda bem falado. Claro, usando o meu macarrão.
+4725 O tio da charamela conseguiu "macarrão grosso liso".
+4726 A maciez deste "grosso liso" só a minha casa consegue.
+4727 O tio da charamela conseguiu "macarrão médio liso".
+4728 A textura deste "médio liso" só a minha casa consegue.
+4729 O tio da charamela conseguiu "macarrão chato".
+4730 A sensação deste "macarrão chato" na língua só a minha casa consegue.
+4731 O tio da charamela conseguiu "macarrão com ovo".
+4732 O sabor deste "macarrão com ovo" só a minha casa consegue.
+4733 Até. Não desanime, força.
+4734 Opa, ouço muito falarem. Parece que o meu macarrão está ajudando.
+4735 Hahaha, virou celebridade. Não foi bom usar o meu macarrão?
+4736 O tio da charamela conseguiu "cenoura".
+4737 O vermelho da "cenoura" é caroteno, faz bem aos olhos.
+4738 Ora, quer alguma coisa aqui?
+4739 ...Entendi, um carrinho.
+4740 Então, gostando de alguma louça, é só dizer.
+4741 Quem é você?
+4742 ...Esta é a minha oficina. Desculpe, mas retire-se.
+4743 Ah! Tio, tio.
+4744 Não esqueço o lámen que comi numa reportagem outro dia.
+4745 Mobilizei todas as minhas forças e descobri a receita.
+4746 Eu ensino a receita; quando conseguir, me deixe provar. Por favor!!
+4747 Pronto para anotar?
+4748 Molho de shoyu escuro, realçador / Frango inteiro x3, cebola / Repolho, yuzu
+4749 Tigela comum, fino ondulado / Ovo cozido (meio), menma / Alga nori, naruto
+4750 Para um lámen leve, o segredo é apurar o dashi com "carcaça" ou "frango inteiro".
+4751 Já "cabeça e pés" têm muito colágeno, que vira gelatina na água e turva o caldo.
+4752 Dashi de ave é fácil de comprar, mas o yuzu é difícil. Fique de olho no custo.
+4753 Tome, o telefone do fornecedor de "yuzu". Boa sorte.
+4754 Você conseguiu o ingrediente "yuzu".
+4755 Ah, quero comer de novo. Não haverá um bom tema para viagem de reportagem...
+4756 Ah, tio. Sempre firme. Hã!? Lámen leve?
+4757 Ora, acho que leve está fora de moda. Agora é a vez do "encorpado".
+4758 Ufufu, é. Que delícia o lámen da última viagem! Só de lembrar o sabor volta à língua.
+4759 Aaah, quero de novo. Né, tio! Posso pedir outra vez?
+4760 Então, pronto para anotar?
+4761 Shoyu escuro, óleo de frango / Toucinho x2, cabeça e pé x2 / Alho-poró, gengibre
+4762 Tigela branca, médio liso / Cebolinha, rodelas de cebolinha / Gola de nori, lombo assado
+4763 O segredo do encorpado é a gordura bem reluzente e o caldo bem grosso.
+4764 O cheiro do caldo incomoda, então o truque é compensar com cebolinha.
+4765 Eu adoro, mas talvez não agrade à maioria das mulheres.
+4766 Reportagem me deixa em chamas!
+4767 Hehe. Ti-o! Ora, encorpado está fora de moda. Agora é "tonkotsu suave de Kyushu".
+4768 Aquele caldo branco cremoso não cheira tanto a porco, e o corpo sem ranço vicia. Enfim.
+4769 Hã! Pedir de novo?
+4770 Se já sabe, vamos, anote, anote!
+4771 Molho de sal, realçador / Joelho de porco branco x3, kombu / Cebola, alho
+4772 Tigela preta, fino liso / Mentaiko, lombo assado / Orelha-de-pau, asatsuki
+4773 "Alho tostado" vai a gosto. E no lugar do "mentaiko", "gengibre vermelho" também cai bem.
+4774 Vou lhe dar o telefone do fornecedor de "mentaiko". Conto com você!
+4775 Você conseguiu "mentaiko".
+4776 Ter um conhecido como o tio, que faz o lámen que quero comer, é uma felicidade.
+4777 Afinal, em que o "lámen" difere do "soba" ou do "udon"?
+4778 Os conhecidos ácidos inosínico e glutâmico, do umami, também se provam em soba e udon.
+4779 Pelas minhas pesquisas, o lámen virou moda no pós-guerra.
+4780 Sim, foi quando houve a "revolução da cultura alimentar" dos japoneses!
+4781 À refeição modesta, centrada na comida japonesa, juntou-se um novo gênero, a comida ocidental...
+4782 Por mais que se coma, quer-se de novo: a essência desse quase vício é...
+4783 Em cheio! "O sabor da gordura"!
+4784 Passa-se diante da casa e aquele cheiro de lámen faz cócegas no nariz...
+4785 Aaah. Só de pensar, já quero comer de novo.
+4786 Tio. Um lámen.
+4787 Ah, sim. Soube pelo Jin: ele avalia o caldo por "gordura" e "densidade".
+4788 A gordura vai assim: 0 nada, 1 brilhosa, 2 lustrosa, 3 reluzente, 4 gordurosa.
+4789 A densidade vai assim: 0 rala, 1 leve, 2 normal, 3 encorpada, 4 cremosa.
+4790 Ele queria dizer coisas mais detalhadas, mas fala de modo curto para se entender.
+4791 Afinal, o que é o "sabor gostoso"? As dúvidas não têm fim.
+4792 O "gostoso" não se sente só nas células do paladar.
+4793 Paladar, olfato, visão, tato, audição. Sente-se o gostoso com os cinco sentidos.
+4794 Tirando o paladar, dizem que a textura na boca responde por 50 a 60% do "gostoso".
+4795 Na China, os elementos básicos são os "cinco sabores": salgado, doce, azedo, amargo e picante.
+4796 Mas o picante vem menos das células do paladar que de um estímulo forte em toda a mucosa.
+4797 Ultimamente, no lugar dele, reconhece-se o "umami".
+4798 Voltando à textura: o formato do macarrão também influi muito no sabor.
+4799 O fino pega mais caldo que o grosso, e o ondulado mais que o liso.
+4800 Mas em caldo pesado o fino pega demais, e em caldo leve o grosso desequilibra.
+4801 Quero que escolha o macarrão conforme o caldo.
+4802 ...Sendo assim, quero que o tio use isto!
+4803 Tarezo entregou "molho de peixe" ao tio.
+4804 Então, tio. Espero um lámen ainda melhor com este ingrediente!!
+4805 Tio. Tio. Escute.
+4806 Desta vez pesquisei a partir do "macarrão".
+4807 A matéria-prima principal do macarrão é a "farinha de trigo".
+4808 Recuando na cultura das massas, chega-se à história do Egito.
+4809 Muito antes de Cristo, a terra lá era mais própria para o trigo que para o arroz.
+4810 E o trigo se conserva melhor em "pó" que em "grão", como se colhe...
+4811 E do Egito para a Europa, a moagem chega na forma de "pão".
+4812 Sim, a moagem do trigo atravessa a Rota da Seda até a China da era "Han".
+4813 Na China começou-se a usar como liga o "kansui", marca do lámen de hoje.
+4814 A massa italiana e a chinesa nasceram separadas? Ou se influenciaram?
+4815 Este ponto também é muito interessante, a tese de que Marco Polo levou...
+4816 Hã!? Ah, fugi do assunto.
+4817 O tal "kansui" é...
+4818 Vinha de lagos naturais da China e é usado há pelo menos 1700 anos.
+4819 Quimicamente, é alcalino, com fosfato de sódio, carbonato ou sais de potássio.
+4820 A alcalinidade faz a proteína da farinha ficar elástica e o pigmento ficar amarelo...
+4821 Ou seja, a "cor", o "cheiro" e a "firmeza" vêm do tratamento alcalino do kansui.
+4822 O kansui chegou com o intercâmbio entre Japão e China após a guerra sino-japonesa...
+4823 Diz-se que o primeiro fabricante de kansui no Japão surgiu na era Taisho.
+4824 Mas no caos do pós-guerra, trapaceiros venderam substitutos perigosos, como soda cáustica...
+4825 e incutiram no povo a ideia de que "macarrão de lámen pode ser perigoso".
+4826 Há quem ainda se preocupe, mas ele nem tem limite de ingestão diária definido.
+4827 E assim a minha pesquisa sobre o "kansui" está "kan-cluída". Ushashashasha...
+4828 É sabido que o primeiro japonês a comer lámen foi "Mito Komon".
+4829 Mas o lámen dele não levava kansui, e os registros dizem "undon"...
+4830 Há quem diga que era, no fim, uma espécie de "udon".
+4831 Depois, com os navios negros, o Japão se abriu e vieram muitos chineses.
+4832 Ficavam num canto do bairro estrangeiro de Yokohama, a futura "Chinatown".
+4833 O "soba de Nanquim" servido lá influenciou muito o "lámen" de hoje.
+4834 O dashi de osso de porco era estranho aos japoneses, sem hábito de comer carne.
+4835 Assim foi ajustado ao shoyu, ao gosto japonês...
+4836 No fim da era Meiji surgiu em Asakusa o "Rairaiken", restaurante chinês popular.
+4837 O "Rairaiken" é o pai do lámen de Tóquio, nome copiado por muitas casas.
+4838 No pós-guerra vieram o lámen instantâneo e o missô de Sapporo: o boom do lámen.
+4839 Mas sobre quando e onde surgiu o nome "lámen", correm várias teses.
+4840 Uma: a massa do chinês "Liu", o "laomin", teve o nome deturpado.
+4841 Outra: na era Taisho, um estudante chinês, "Wang Wencai", cozinhava na casa "Takeya"...
+4842 e, ao batizar o prato, juntou o "rá" com que sempre respondia: lámen.
+4843 Outra: na China o molho grosso é "lu", e a massa com lu virou "lumen".
+4844 Há ainda as teses do "laomen" e do "raumen".
+4845 Ah, sim, hoje eu queria entregar isto ao tio!!
+4846 Tarezo entregou "molho de gergelim" ao tio.
+4847 O lámen é um superalimento de que o Japão se orgulha.
+4848 O macarrão é o prato principal, o caldo é a sopa e a cobertura, o acompanhamento.
+4849 Tudo numa só tigela, tocando em harmonia. Uma comida realmente fantástica.
+4850 Há quem deixe o caldo por dieta, mas é um grande desperdício.
+4851 Um lámen de Tóquio tem as calorias de uma porção de sushi, e a cobertura equilibra.
+4852 O caldo é extrato de umami do tutano e repõe o colágeno que falta.
+4853 A meu ver, só se entende o sabor de um lámen comendo três vezes.
+4854 Lámen não sai de fábrica, cada dia fica diferente.
+4855 Nos de personalidade forte, o preconceito faz errar a avaliação.
+4856 Mas fazê-lo sair igual todo dia é a arte do artesão.
+4857 Dizem que "lámen quente é mais gostoso", e há razão.
+4858 O caldo costuma levar ossos de porco ou frango, ricos em "gordura insaturada".
+4859 Esfriando, ela oxida fácil e surge aquele cheiro característico.
+4860 O segredo é tratá-lo com verduras e especiarias, e o calor ajuda a soltar o aroma.
+4861 O tempo para saborear um lámen equivale ao tempo de cozimento do macarrão.
+4862 O cozimento muda com a espessura: o fino é rápido, o grosso demora,
+4863 e o tempo até o macarrão passar do ponto acompanha o cozimento.
+4864 Lámen com muita cobertura pode esfriar o caldo, coma sabendo disso.
+4865 Com tonkotsu no dashi, em geral se chama caldo tonkotsu.
+4866 Eu prefiro chamar de "tonkotsu" o caldo branco no estilo de Kyushu.
+4867 O caldo branco está bem emulsionado: o sal fica redondo, sem gordura aparente, suave.
+4868 "Emulsificar" é unir água e óleo, mas não basta ter água e gordura.
+4869 É preciso um emulsificante, e a gelatina é muito forte nisso.
+4870 E no preparo sempre se ferve o caldo em fogo alto por horas.
+4871 Cozinhar o osso sem quebrá-lo dá umami do tutano, mas fica surpreendentemente leve.
+4872 Mudando de assunto, o sabor muda com a temperatura. O sal fica mais suave no quente.
+4873 E por falar em temperatura: nada pior que lámen frio.
+4874 Um pesquisador de culinária fez testes: há uma temperatura em que se sente gostoso.
+4875 Testes com água mostram que 25 graus acima ou abaixo do corpo dão estímulo agradável.
+4876 Com o corpo a 36 ou 37 graus, são 60 a 70 no quente e 12 a 5 no frio.
+4877 É sabido que o "chá" também tem a sua temperatura ideal.
+4878 A propósito, tio, fiz um haicai sobre lámen. Que tal?
+4879 "Puxa o carrinho / no mundo tão gelado / leva o lámen"
+4880 Ushashashasha. Nada mau, não?
+4881 Oh! Saiu mais um!
+4882 "Quem sorve o lámen / escuta lá no fundo / o grilo a cantar"
+4883 Quer dizer: "o lámen comido quando o ronco da barriga não sossega é o melhor!"
+4884 Um pouco difícil? Então um fácil...
+4885 "Charamela, / ah, charamela, / charamela"
+4886 Só tem a métrica mesmo. Ushashashasha!
+4887 Pois bem, hoje lhe ofereço isto!
+4888 Tarezo entregou "cinco especiarias" ao tio.
+4889 A "menma" antigamente se chamava "shinachiku", bambu de Shina.
+4890 Shina é a China atual; hoje o nome é tido como errado e não se usa...
+4891 A origem é antiga: Índia e Pérsia chamavam o país de Qin de "Shin-china".
+4892 O "shina soba" passou a "chuka soba", mas ainda há vestígios.
+4893 Às vezes vejo crianças dando a "menma" aos pais,
+4894 e penso que é porque ainda não têm força para mastigar.
+4895 Há crianças que não gostam de coisas viscosas, como nameko e natto,
+4896 não é manha: como o wasabi, passa a ser gostoso quando adulto.
+4897 Forçar a comer, ao contrário, não é bom!
+4898 E os alimentos viscosos e pegajosos têm polissacarídeos,
+4899 que agem como enzimas nas células, combatem vírus e reforçam a imunidade.
+4900 São os "alimentos de fungos", o terceiro grupo, depois dos animais e vegetais.
+4901 Mas, mudando de assunto, o tio conhece isto?
+4902 Tarezo entregou "paiko" ao tio.
+4903 Ushashashasha! Parece que nunca viu!!
+4904 Então, tio. Espero um lámen ainda melhor com este ingrediente!!
+4905 Tio, tio. Sabe?
+4906 Quem terá inventado de pôr manteiga no lámen?
+4907 Pelas minhas pesquisas, um dono de casa de lámen ia fazer um para a filha e faltou banha.
+4908 Pôs manteiga no lugar: dizem que foi o começo.
+4909 A manteiga tem um aroma único entre as gorduras e combina com o missô...
+4910 Já é uma cobertura clássica.
+4911 A propósito, o seu lámen parece sempre se esforçar no preço...
+4912 O preço do lámen tem a ver, por incrível que pareça, com o táxi.
+4913 Há uma relação: uma tigela de lámen custa mais ou menos a bandeirada do táxi.
+4914 Mas, gastando, pode-se ter a refeição luxuosa e gostosa que quiser.
+4915 Só que, para mim, não há mais gratidão em comer bem sem gastar?
+4916 Esse é o verdadeiro luxo que concebo! Esse é o "lámen".
+4917 Hã!? Já ouviu essa história...
+4918 Descobriu que copiei do Jin Kamikaze. Ushashashashasha
+4919 Hã!? E o resto também!? Isso é segredo. Ushashashashasha
+4920 Ooh, o do carrinho! Que bom que veio, aru!
+4921 Hoje também muitos fregueses! Negócios de vento em popa, aru!!
+4922 Ah, o do carrinho!
+4923 Muito obrigado por aquela vez. Agradeço em nome dos funcionários.
+4924 Apareça quando quiser, sem cerimônia. Estaremos esperando!
+4925 Ah, o do carrinho. A minha casa vai sempre bem, ótimo, né.
+4926 O tio do carrinho devia comer o meu lámen de vez em quando.
+4927 Ooh, é o tio!
+4928 Hum, por que estou aqui?
+4929 Às vezes é bom uma comida chinesa de verdade! Guhaguhaguhaa!
+4930 Ooh, não é o tio?
+4931 Huum, essa tal televisão é bem interessante.
+4932 Qualquer hora vou ter de comprar uma como material de pesquisa.
+4933 Hã!? Tudo o que tem aqui é feito por máquina?
+4934 ...Tio, o que é máquina?
+4935 Ainda me falta muito estudo, né...
+4936 Ah, tio...
+4937 Desculpe, estou fechando um texto...
+4938 Quando terminar o trabalho, vou comer lámen.
+4939 Muito bem, força!
+4940 Ué, é o tio.
+4941 É, acabei de sair da escola.
+4942 Hã, desviar do caminho...?
+4943 Não ligue, não ligue! ...Mas não conte ao professor.
+4944 Olá! Tio!!
+4945 Hã, se o bolso aguenta?
+4946 Na verdade... só tomei um café...
+4947 Mas dá para ouvir os discos mais novos! Que sorte. Hahahahaha!!
+4948 Guhaguhaguhaa! É o tio!!
+4949 Hum? O que foi! Veio procurar algum imóvel?
+4950 Na próxima, prepare um lámen de luxo! Guhaguhaguhahaa!
+4951 O Kinzo não deve voltar tão cedo.
+4952 Preciso falar com ele sobre a verba da pesquisa. Vou ficar aqui mais um pouco.
+4953 Opa, seja bem-vindo!!
+4956 Huum, enguia é mesmo uma delícia. Todos deviam comer mais enguia!
+4957 Não haverá propaganda de enguia melhor que o "dia do boi" do verão...
+4958 Ah, o tio do carrinho.
+4959 Desculpe o outro dia. Dei um vexame...
+4960 Conto com o senhor daqui em diante!!
+4961 Ué, é o do carrinho.
+4962 ...O meu marido chamou você de novo?
+4963 Vive incomodando os outros...
+4964 É um traste, mas não leve a mal.
+4965 Ora, é você?
+4966 Ainda não comecei a ler a sorte.
+4967 Daqui a pouco vou para o lugar de sempre.
+4968 ...Não vou dizer para não fumar...
+4969 Mas cuidado para não fumar demais.
+4970 Ah, tio!
+4971 O que faço na tabacaria?
+4972 Claro que não fumo! Meu pai pediu!
+4973 ...Hehe, com o trocado desta vez vou comer o lámen do tio!
+4974 Então até mais, tio!

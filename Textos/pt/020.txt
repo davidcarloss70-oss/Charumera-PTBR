@@ -1,0 +1,260 @@
+5387 Hum, bom. Mas queria mais cheiro de lámen.
+5388 Hum, bom. Mas achei meio doce.
+5389 Hum, sei. Gosto de encorpado, mas este é grosso demais.
+5390 Hum, sei. Gosto de encorpado, mas este é gordo demais.
+5391 Hum, sei. Este cheiro me incomoda.
+5392 Hum, sei. Este ardor me incomoda.
+5393 Hum, sei. Acho razoável.
+5394 Hum, sei. Gosto de encorpado, caldo mais grosso seria melhor.
+5395 Hum, sei. Gosto de encorpado, caldo mais gordo seria melhor.
+5396 Hum, sei. Queria mais cheiro de lámen.
+5397 Hum, sei. Queria um tempero mais picante.
+5398 Gosto de encorpado, mas isto é um grude, não dá.
+5399 Gosto de encorpado, mas tanta gordura faz mal.
+5400 Um lámen fedido assim não dá!
+5401 Ardor tem limite!
+5402 Sou do encorpado: caldo ralo, não, por favor!
+5403 Sou do encorpado: sem gordura, não, por favor!
+5404 Sem cheiro de lámen nem parece lámen!
+5405 Está doce! Me poupe!
+5406 Depois de beber, lámen! Que sorte, tio!
+5407 Ah, bom. Mas o caldo está grosso demais. Hic.
+5408 Ah, bom. Mas está um pouco gordo demais. Hic.
+5409 Ah, bom. Mas o cheiro me incomoda. Hic.
+5410 Ah, bom. Mas parece ardido demais. Hic.
+5411 Ah, que lámen bom. Volto outra vez. Hic.
+5412 Ah, bom. Mas o caldo está ralo. Hic.
+5413 Ah, bom. Mas falta impacto de gordura. Hic.
+5414 Ah, bom. Mas lámen tem que cheirar mais. Hic.
+5415 Ah, bom. Mas está meio doce. Hic.
+5416 Hum. O caldo está grosso demais. Hic.
+5417 Hum. Está gordo demais para mim. Hic.
+5418 Hum. O cheiro me atrapalha de comer. Hic.
+5419 Hum. É um pouco forte para mim. Hic.
+5420 Hum. Razoável. Hic.
+5421 Hum. Queria o caldo mais encorpado. Hic.
+5422 Hum. Queria um pouco mais de gordura. Hic.
+5423 Hum. Queria cheiro de lámen. Hic.
+5424 Hum. Está meio doce para mim. Hic.
+5425 Urp! Caldo grosso demais... Desculpe, não desce. Hic.
+5426 Uau! Depois de beber, nada de gordura. Hic.
+5427 Hum! Depois de beber, este fedor me enjoa. Hic.
+5428 Fogo na boca, suor... Até curou a bebedeira. Hic.
+5429 Uí. Mesmo bêbado, caldo tão ralo não dá. Hic.
+5430 Uí. Mesmo bêbado, tão pouca gordura não dá. Hic.
+5431 Não cheira nada a lámen. Hic.
+5432 Ué? Este lámen está doce demais. Hic.
+5433 Um lámen gostoso é o maior achado!
+5434 É gostoso mesmo. Mas é muito para este aqui.
+5435 É gostoso mesmo. Mas é meio luxuoso para mim.
+5436 É gostoso mesmo. Mas o cheiro me incomoda, né.
+5437 É gostoso mesmo. Mas parece ardido demais, né.
+5438 É gostoso mesmo. Venho comer todo dia.
+5439 É gostoso mesmo. Mas queria mais sustança, né.
+5440 É gostoso mesmo. Mas queria mais requinte, né.
+5441 É gostoso mesmo. Mas queria mais cheiro de lámen, né.
+5442 É gostoso mesmo. Mas parece meio doce, né.
+5443 Hum. É muito para mim.
+5444 Hum. Luxo demais para vir todo dia, né.
+5445 Hum. O cheiro me atrapalha de comer, né.
+5446 Hum. É um pouco forte para mim, né.
+5447 Hum. Queria um pouco mais, né.
+5448 Hum. Queria mais requinte, né.
+5449 Hum. Lámen não devia cheirar mais a lámen?
+5450 Hum. Acho um pouco doce, né.
+5451 É mais do que eu consigo comer, né! Urp!
+5452 Luxo demais, perdi a vontade!
+5453 Odeio este cheiro! Não é do meu gosto!
+5454 Ardiiido. A língua dormiu.
+5455 Com tão pouco nem sinto que comi, né.
+5456 Que coisa mais pobre, né.
+5457 Não cheira nada a lámen, né.
+5458 Doce demais para mim, né.
+5459 Sou muito feliz por achar um lámen tão bom.
+5460 Hum, é bom. Mas a quantidade me incomodou.
+5461 Hum, é bom. Mas o luxo me incomodou um pouco.
+5462 Hum, é bom. Mas o cheiro me incomodou.
+5463 Hum, é bom. Mas o ardor me incomodou um pouco.
+5464 Hum, é bom. Quero vir todo dia.
+5465 Hum, é bom. Mas achei pouco.
+5466 Hum, é bom. Mas faltou um pouco de requinte.
+5467 Hum, é bom. Mas faltou aquele cheiro de lámen.
+5468 Hum, é bom. Mas achei um pouco doce.
+5469 Hum. A quantidade me incomodou um pouco.
+5470 Hum. Luxo demais para eu vir todo dia.
+5471 Hum. O cheiro incomoda um pouco.
+5472 Hum. Talvez seja um pouco forte demais.
+5473 Huum. Talvez razoável.
+5474 Hum. Talvez queira um pouco mais.
+5475 Hum. Talvez falte um pouco de requinte.
+5476 Hum. Talvez falte o cheiro típico de lámen.
+5477 Hum. Talvez esteja um pouco doce.
+5478 Desculpe. Era demais e sobrou.
+5479 Desculpe. Tanto ingrediente caro me intimida.
+5480 Desculpe. Não suporto cheiro tão forte.
+5481 Desculpe. É forte demais, não consigo mais.
+5482 Desculpe. É pouco demais.
+5483 Desculpe. Assim está pobre demais.
+5484 Desculpe. Não sinto o cheiro típico neste lámen.
+5485 Desculpe. Está doce, não dá para mim.
+5486 Lámen de carrinho tão bom, que surpresa! Tio, um amor!
+5487 É, gostoso. Pena ser muita quantidade.
+5488 É, gostoso. Mas o luxo me incomoda.
+5489 É, gostoso. Mas o cheiro fica no nariz.
+5490 É, gostoso. Mas parece meio ardido.
+5491 Hum, que delícia! Comeria todo dia.
+5492 É, gostoso. Mas o pouco me incomoda.
+5493 É, gostoso. Mas queria um pouco mais de requinte.
+5494 É, gostoso. Mas parece não cheirar a lámen.
+5495 É, gostoso. Mas parece meio doce.
+5496 Hum, sei. Um pouco menos seria melhor, não?
+5497 Hum, sei. Luxo demais para eu vir todo dia.
+5498 Hum, sei. O cheiro me atrapalha de comer.
+5499 Hum, sei. É um pouco forte demais.
+5500 Hum, sei. Acho razoável.
+5501 Hum, sei. Um pouco mais ficaria ideal, não?
+5502 Hum, sei. Mais caprichado é mais o meu gosto.
+5503 Hum, sei. O cheiro não parece de lámen.
+5504 Hum, sei. Acho doce demais para mim.
+5505 ...Desculpe, mas é muita comida.
+5506 ...Desculpe, mas é luxuoso demais.
+5507 ...Desculpe, mas o cheiro é forte demais.
+5508 ...Desculpe, mas é ardido demais.
+5509 ...Desculpe, mas é pouco demais.
+5510 ...Desculpe, mas é pobre demais.
+5511 ...Desculpe, mas não cheira nada a lámen.
+5512 ...Desculpe, mas é doce demais.
+5513 Não sabia que lámen era tão bom! Adorei!
+5514 Hum, bom. Mas a quantidade me incomoda.
+5515 Hum, bom. Mas para lámen parece luxo demais.
+5516 Hum, bom. Mas o cheiro me incomoda.
+5517 Hum, bom. Mas parece meio ardido.
+5518 Hum, que delícia! Comeria todo dia.
+5519 Hum, bom. Mas o pouco me incomoda.
+5520 Hum, bom. Mas queria um pouco mais de requinte.
+5521 Hum, bom. Mas parece faltar cheiro de lámen.
+5522 Hum, bom. Mas parece meio doce.
+5523 Desculpe deixar tanto. É muito para mim.
+5524 Desculpe. É luxo demais para eu vir todo dia.
+5525 Desculpe. O cheiro atrapalha, não acho bom.
+5526 Desculpe. É um pouco forte para mim.
+5527 Huum, sei. Acho razoável.
+5528 Desculpe. Queria um pouco mais.
+5529 Desculpe. Queria um pouco mais caprichado.
+5530 Desculpe. Acho que falta cheiro de lámen.
+5531 Desculpe. Só consigo achar doce demais.
+5532 ...É demais, não dá. Este lámen.
+5533 ...É luxo demais, não dá. Este lámen.
+5534 ...É fedido demais, não dá. Este lámen.
+5535 ...É ardido demais, não dá. Este lámen.
+5536 ...É pouco demais, não dá. Este lámen.
+5537 ...Tão pobre não dá. Este lámen.
+5538 ...Sem cheiro de lámen não dá. Este lámen.
+5539 ...É doce demais, não dá. Este lámen.
+5540 Ai, que delícia! Vou contar às vizinhas!
+5541 Ai, gostoso. Só é um pouco farto demais.
+5542 Ai, gostoso. Só o luxo me preocupa um pouco.
+5543 Ai, gostoso. Só o cheiro me incomoda um pouco.
+5544 Ai, gostoso. Só o ardor me incomoda um pouco.
+5545 Ai, que delícia! Sabor encantador. Comeria todo dia.
+5546 Ai, gostoso. Só é um pouco pouco.
+5547 Ai, gostoso. Só faltou um pouco de requinte.
+5548 Ai, gostoso. Só o cheiro de lámen está fraco.
+5549 Ai, gostoso. Só o doce me incomoda um pouco.
+5550 Hum. É um pouco farto demais para mim.
+5551 Hum. Não será luxo demais para mim?
+5552 Hum. Este cheiro fica no meu nariz.
+5553 Hum. Não será ardido demais para mim?
+5554 Hum. Razoável.
+5555 Hum. Eu também queria um pouco mais.
+5556 Hum. Queria um pouco mais de requinte.
+5557 Hum. Aquele cheiro de lámen está fraco.
+5558 Hum. Parece um tantinho adocicado.
+5559 É farto demais. As vizinhas diriam o mesmo.
+5560 Uma dona de casa precisa de coragem para tanto luxo!
+5561 Lámen fedido assim deve fazer mal, preocupa.
+5562 Ardido demais! As vizinhas diriam o mesmo.
+5563 Sou uma frágil dona de casa, mas isto não me enche!
+5564 Que lámen pobre! Está economizando no material?
+5565 Não tem nada daquele cheiro de lámen!
+5566 Doce demais! As vizinhas diriam o mesmo.
+5567 Que lámen gostoso! Agora vou esperar a saída do trabalho!
+5568 Sempre gostoso. Mas a quantidade me incomoda.
+5569 Sempre gostoso. Mas o luxo me incomoda.
+5570 Sempre gostoso. Mas o cheiro me incomoda.
+5571 Sempre gostoso. Mas parece ardido demais.
+5572 Sempre gostoso. Comeria todo dia.
+5573 Sempre gostoso. Mas o pouco me incomoda.
+5574 Sempre gostoso. Mas queria mais requinte.
+5575 Sempre gostoso. Mas parece faltar cheiro de lámen.
+5576 Sempre gostoso. Mas parece meio doce.
+5577 Hum, sei. É muito para mim.
+5578 Hum, sei. Luxo demais para eu vir todo dia.
+5579 Hum, sei. O cheiro atrapalha, não acho bom.
+5580 Hum, sei. É um pouco forte para mim.
+5581 Hum, sei. Razoável, né?
+5582 Hum, sei. Acho que queria um pouco mais.
+5583 Hum, sei. Queria um pouco mais de requinte.
+5584 Hum, sei. Eu queria mais cheiro de lámen.
+5585 Hum, sei. Acho meio doce para mim.
+5586 É demais. Não acha, tio?
+5587 É luxo demais. Não acha, tio?
+5588 O cheiro é forte demais. Não acha, tio?
+5589 É ardido demais. Não acha, tio?
+5590 É pouco demais. Não acha, tio?
+5591 É mixuruca demais. Não acha, tio?
+5592 Não cheira nada a lámen. Não acha, tio?
+5593 É doce demais. Não acha, tio?
+5594 Os fregueses falaram e é ótimo mesmo! Virei superfã!
+5595 Comida boa é uma maravilha! Mas é muita.
+5596 Comida boa é uma maravilha! Mas o luxo incomoda.
+5597 Comida boa é uma maravilha! Mas o cheiro incomoda.
+5598 Comida boa é uma maravilha! Mas parece ardida.
+5599 Comida boa é uma maravilha! Vou propagandear na loja.
+5600 Comida boa é uma maravilha! Mas é pouca.
+5601 Comida boa é uma maravilha! Mas falta requinte.
+5602 Comida boa é uma maravilha! Mas falta aroma de lámen.
+5603 Comida boa é uma maravilha! Mas parece doce.
+5604 Hum, sei. Tanta comida assim vai me engordar.
+5605 Hum, sei. Com tanto luxo não dá para vir todo dia.
+5606 Hum, sei. Cheirando assim não posso voltar à loja.
+5607 Hum, sei. Ardido assim parece fazer mal ao estômago.
+5608 Hum, sei. Não sei, não.
+5609 Hum, sei. Sem mais quantidade, a fome volta logo.
+5610 Hum, sei. Sem mais capricho não tem impacto.
+5611 Hum, sei. Lámen sem um aroma não é bom.
+5612 Hum, sei. Doce assim não parece lámen.
+5613 Ora, tio. É demais, não dou conta!
+5614 Ora, tio. Luxo demais, perco a vontade!
+5615 Ora, tio. Cheiro forte demais, perco a vontade!
+5616 Ora, tio. Ardido demais, perco a vontade!
+5617 Ora, tio. Pouco demais, perco a vontade!
+5618 Ora, tio. Chinfrim demais, perco a vontade!
+5619 Ora, tio. Sem cheiro nenhum, perco a vontade!
+5620 Ora, tio. Doce demais, perco a vontade!
+5621 Sabor que convence! Convencidíssimo!
+5622 Hum, hum, é bom. Mas a quantidade incomoda um tanto.
+5623 Hum, hum, é bom. Mas o luxo incomoda um tanto.
+5624 Hum, hum, é bom. Mas o cheiro incomoda um tanto.
+5625 Hum, hum, é bom. Mas o ardor incomoda um tanto.
+5626 Hum, hum, é bom. Comi tudo.
+5627 Hum, hum, é bom. Mas a quantidade deixa a desejar.
+5628 Hum, hum, é bom. Mas podia ser mais caprichado.
+5629 Hum, hum, é bom. Mas queria mais aroma de lámen.
+5630 Hum, hum, é bom. Mas parece meio doce.
+5631 Humm. É um tanto demais.
+5632 Humm. É um tanto luxuoso.
+5633 Humm. O cheiro fica um tanto no nariz.
+5634 Humm. O ardor é um tanto forte.
+5635 Humm. Eu diria que é razoável.
+5636 Humm. Queria um pouco mais de quantidade.
+5637 Humm. Queria um pouco mais caprichado.
+5638 Humm. Queria o aroma um pouco mais forte.
+5639 Humm. Queria o tempero mais picante.
+5640 Não me convence. Essa quantidade não se aceita!
+5641 Não me convence. Tanto luxo, convenhamos!
+5642 Não me convence. Esse cheiro não se aceita!
+5643 Não me convence. Esse ardor é de amargar!
+5644 Não me convence. Isto é pouco demais!
+5645 Não me convence. Que miséria!
+5646 Não me convence. Não tem aroma algum de lámen!

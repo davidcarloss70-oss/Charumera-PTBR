@@ -1,0 +1,260 @@
+421 É, um triciclo e uma caminhonete bateram de frente!
+422 Ei, alguém chame um guarda, depressa!
+423 Que coisa! Tio, passo aqui depois!
+424 O tio estava atendendo quando o guarda veio mais uma vez.
+425 Opa... boa, boa noite...
+426 Fi-finalmente terminei todo o serviço. Posso comer um lámen?
+427 ...Hã. Não há ingredientes?!
+428 ...E-entendo. Já acabou tudo...
+429 Não tem jeito. Ficou tão tarde.
+430 Volto outro dia...
+431 O tio tomou uma decisão pelo guarda.
+432 Tarde da noite. Quando o tio já pensava em fechar, o guarda apareceu de novo.
+433 T-tio, o que houve? Tão tarde assim...
+434 Hã? ...Por minha causa?
+435 Puxa, estou comovido. O senhor se deu ao trabalho só por mim...
+436 E-então, desta vez sim... Vou provar!
+437 Q-que delícia, é realmente uma delícia!
+438 O lámen de hoje, com o carinho do tio, está quentinho e gostoso!
+439 Ver o guarda tão contente deixou o tio muito satisfeito...
+440 Para agradecer, vou lhe contar uma coisa boa.
+441 Qualquer dia, visite a "fábrica de macarrão" do bairro Menma.
+442 Lá todos me conhecem. Com certeza você vai arranjar um bom macarrão.
+443 (teste)
+444 Agora tenho que fazer a ronda. Com licença!
+445 B-boa noiteee.
+446 Ué? Seu guarda, o que é essa menina?
+447 Titio, papá, papá...
+448 É que vou cuidar da filha da minha irmã por uns tempos.
+449 Ah, é? E o nome dela?
+450 Chama-se Natsumi. Todos a chamam de Nacchan.
+451 Nacchan, Nacchan.
+452 Hahaha... Que fofa.
+453 Queria dar um pouco para a Nacchan também... Posso?
+454 Ah, então vou buscar uma tigelinha.
+455 Vamos, Nacchan. É um lámen bem gostoso!
+456 ...Não, não queeero.
+457 Ih... Não quer?
+458 Hmmmmmm...
+459 O que foi? Um lámen tão gostoso.
+460 Hum, pelo visto não agradou o gosto da Nacchan.
+461 Peço desculpas. Fizeram com tanto cuidado...
+462 Não, não, nem pense nisso.
+463 Mas eu queria que a Nacchan também conhecesse o sabor do lámen.
+464 ...Tio. Será que o senhor daria um jeito?
+465 Mu-muito obrigado!
+466 É o meu mestre! Eu ajudo também!
+467 A Nacchan adora curry, então use isto, por favor.
+468 O tio conseguiu "curry".
+469 A Nacchan não pode ficar muito tempo no bairro, então agradeço se terminar logo.
+470 M-mestre! É a primeira vez que usamos curry!
+471 Vamos voltar logo e fazer o "lámen de curry"!
+472 A Nacchan vai embora logo, então só vai dar para ela provar uma vez.
+473 Se errar, ela não vai comer de novo!
+474 Depois de fazer o lámen, tem que registrar e colocar à venda.
+475 Posto à venda, é só sair pelo bairro e trabalhar.
+476 Pode vender em qualquer lugar, mas às vezes a pessoa demora a aparecer.
+477 Nesse caso, venda normalmente algumas vezes para aumentar a contagem de tigelas.
+478 Certo? Não esqueça de pôr o "lámen de curry" à venda.
+479 Então vamos voltar para a cozinha e fazer o lámen!
+480 Isto não queeero!
+481 Nãooo!
+482 Ih...
+483 Mestre, este lámen também não agradou a Nacchan.
+484 Peço desculpas. Fizeram com tanto cuidado...
+485 Mas eu queria que a Nacchan também conhecesse o sabor do lámen.
+486 Gostoso! Gostoso!
+487 Nacchan goooosta de curry!
+488 Que jeito bom de comer!
+489 Então eu também vou provar.
+490 Hum... que delícia!
+491 O curry e este macarrão se combinam de forma magnífica!
+492 Tio, este lámen...
+493 não ficaria ainda mais gostoso com "＠＠＠" e "×××"?
+494 É verdade... pois é.
+495 Mas que sabor magnífico. É o nosso tio!
+496 Agradeço de coração!
+497 Né, Ippeizinho. Lámen é gostoso, né?
+498 Assim o carrinho do tio ganhou o lámen de curry.
+499 O tio e Ippei ficaram aliviados ao ver a alegria sincera da Nacchan.
+500 Opa... boa noite.
+501 Tio, como vai? O lámen de curry...
+502 Sejam bem-vindos! Seu guarda, Nacchan, estávamos esperando.
+503 Nooossa, então este é o lámen de curry!
+504 Uaaau!
+505 Nacchan, vamos logo provar!
+506 Então é você que abriu um carrinho...
+507 Empenho no trabalho é bom, mas vender perto do meu estabelecimento, o que é isso?
+508 Sou Miyako Miyamoto, dona da hospedaria Tamaya.
+509 Não conhece a Tamaya? É afamada como a melhor do bairro Naruto...
+510 Não conhece... Bem, às vezes há pessoas assim...
+511 Já que o destino nos juntou, acho que vou provar o seu lámen.
+512 Se só há isto, paciência.
+513 Vou provar.
+514 Então, com licença.
+515 Ora...
+516 Hum...
+517 .......
+518 Obrigada pela refeição.
+519 Frequente o meu estabelecimento para aprender.
+520 Então, voltarei outra vez.
+521 A dona apontou, sobre o uso das coberturas, coisas que nem o tio sabia.
+522 M-mestre! Hoje aconteceu uma coisa séria.
+523 A d-dona da Tamaya veio à loja...
+524 E-e-e então... I-imagine... ela foi embora sem comer o lámen!
+525 Ah... N-não sei!
+526 Não disse uma palavra, só ficou sentada. Será que queria alguma coisa?
+527 Que pessoa esquisita!
+528 Coroa, ouviu? A Tamaya lançou um lámen igual ao seu outra vez.
+529 Em vez de criar um prato novo, só copia. A dona é espertinha, hein.
+530 Opa... falando nela...
+531 M-m-m-m-m-mestre!
+532 A d-d-d-dona...
+533 v-v-veio de novooo!
+534 Hã...? Q-quando...
+535 E-ela entrou sozinha pela porta dos fundos.
+536 Eu levei um baita susto...
+537 Ah! Esqueci de anotar o pedido!
+538 É... com licença...
+539 Ah, tio! Hoje está na loja! Esta noite estou de plantão.
+540 Para aguentar a noite, quero um lámen bem revigorante! Ora, não é a dona da hospedaria!
+541 Que coisa rara!
+542 Em breve irei à Tamaya também! Um policial não faz preferências!
+543 Se precisar, chame a qualquer hora. Com licença!
+544 Mas é que...
+545 Tio, um lámen com urgência! Ainda estou no meio de uma reportagem.
+546 Ah, dona. Conto com outra entrevista, hein!
+547 S-sim...
+548 Antes do fechamento é uma correria. Obrigada, eu volto!
+549 O que será que a dona veio fazer?
+550 Ah! I-isto é...
+551 M-mestre, tem uma carta para o senhor! É da dona...
+552 Será que ela queria entregar isto?
+553 Ao tio,
+554 Perdoe a franqueza: no começo achei que puxava o carrinho por passatempo.
+555 Mas agora tem uma loja tão boa e clientes fiéis.
+556 Isso quer dizer que o seu lámen foi reconhecido.
+557 Sinceramente, não pensei que chegaria tão longe. Curvo-me ao seu esforço.
+558 De agora em diante, não como rivais, mas como quem ama o lámen, vamos nos empenhar para que todos
+559 possam saborear um bom lámen. Se eu puder ajudar em algo, conte comigo.
+560 Fui cumprimentá-lo pela abertura, mas o senhor parecia ocupado, então escrevo.
+561 Atenciosamente, Miyako Miyamoto, dona da Tamaya.
+562 P.S. Apontam que o seu lámen e o nosso se "parecem",
+563 mas não houve cópia: como se diz, "há sósias no mundo", foi pura coincidência.
+564 Registro isto para evitar qualquer mal-entendido.
+565 É-é... deseja algo?
+566 Não... é que... Hum, deixe estar.
+567 F-fiquei curioso. Diga, por favor.
+568 Ah, é? Que bom. Então, enquanto como um lámen...
+569 Então... só há isto. Se não há outro, paciência. Por favor.
+570 Pois bem...
+571 O que quero dizer é...
+572 Pode esperar eu terminar? Falar comendo é falta de modos.
+573 Então, sobre o pedido que fiz há pouco...
+574 N-não pediu nada, nãooo.
+575 Quem me mandou falar foi você, Ippeizinho!
+576 É que parecia que queria falar, então eu disse "pode dizer"...
+577 Não enrole, seja homem.
+578 Ui...
+579 O assunto é: conhece a lagosta "ise-ebi"?
+580 Aquele camarãozão, né? É carooo.
+581 Isso, a nobre "ise-ebi". Não daria uma cobertura de lámen?
+582 Não sei... nunca comi.
+583 Não tem vontade de provar?
+584 T-tenho!
+585 Acho que deve ser gostoso...
+586 É, sim. Com certeza é uma delícia!
+587 Quer comer, não quer? O "lámen de lagosta".
+588 M-mas claro...
+589 Então faça. Vou experimentar também na minha casa.
+590 Hãã?
+591 Então está combinado. Força, tio.
+592 M-mestreee, me desculpe. F-foi por minha causa...
+593 Hã, vai mesmo fazer?! O "lámen de lagosta"!
+594 M-mestre... eu ajudo!
+595 Lámen de lagosta, né? Precisamos de lagosta.
+596 Então o jeito é ir ao mercado de peixe.
+597 Com licença, tem lagosta?
+598 O quê! Lagosta!
+599 Não tem! O mercado já fechou.
+600 Ah, nããão.
+601 Se quer, tem que vir bem cedo.
+602 É que eu não sou de acordar cedo.
+603 E ultimamente quase não se pesca lagosta. É difícil de conseguir.
+604 Quêêê.
+605 Ei, você. É dono de lámen, né?
+606 Q-quem é o senhor?
+607 Sou Tasuke Umino, pescador.
+608 Ah... um pescador.
+609 Adoro lámen. Se não se importa, me sirva uma tigela.
+610 Passei a noite no mar e estou gelado até os ossos.
+611 Quero algo que esquente.
+612 Pode ser?
+613 Opa, obrigado. Vai rapidinho.
+614 Só há isto...? Desde que esquente, está bom. Vai rápido.
+615 O lámen do meu gosto?
+616 Bom... sou pescador, então um lámen que esquente e venha cheio de frutos do mar.
+617 Qualquer hora faça um lámen do meu jeito.
+618 Vamos lá, vou provar.
+619 Obrigado, me esquentou.
+620 É-é... o senhor é pescador, né?
+621 Sou, sim.
+622 É-é... não se consegue pescar lagosta?
+623 Lagosta? Um dono de lámen precisa disso?
+624 S-sim. Para pôr no lámen...
+625 Lagosta... no lámen, é?
+626 S-sim! Não fique bravo. T-tem um motivo...
+627 Hahaha... Não estou bravo.
+628 Só achei um lámen divertido.
+629 Veio a calhar. Tenho uma lagosta que peguei hoje cedo.
+630 Se quiser, pode usar.
+631 S-s-s-s-sério?! M-m-muito obrigadooo!
+632 Você conseguiu o ingrediente "lagosta".
+633 De vez em quando monte o carrinho por aqui também.
+634 Vou ficar esperando.
+635 M-m-muito obrigado!
+636 M-mestre! Que bom que conseguimos a lagosta!
+637 Vamos voltar logo e fazer o "lámen de lagosta"!
+638 Depois de fazer o lámen, tem que registrar e colocar à venda.
+639 Depois é só ir às "Termas Naruto", onde está a dona.
+640 Certo? Não esqueça de pôr o "lámen de lagosta" à venda.
+641 Ah, d-d-dona! Ficou pronto o "lámen de lagosta"!
+642 É mesmo... Que expectativa.
+643 Então vou provar agora.
+644 E-espere um pouquinho!
+645 Quanto tempo vou esperar!
+646 Então, vou provar o "lámen de lagosta".
+647 E-então este é o "lámen de lagosta"...
+648 Coroa, sabia? A Tamaya lançou um "lámen de lagosta".
+649 Q-q-q-quêêê!
+650 O que foi, Ippei?
+651 É-é-é que... ...... e foi assim que aconteceu.
+652 Hahaha... Passaram a perna em vocês.
+653 Vamos lá reclamar, coroa?
+654 É, deixa para lá. É só fazer um lámen ainda melhor.
+655 E-eu não me conformo!
+656 Não fique tão bravo. Até mais!
+657 M-mestre, eu vou dar tudo de mim!
+658 Obrigada. Ficou um pouco abaixo do esperado.
+659 S-só isso?
+660 Assim não posso servir no meu estabelecimento.
+661 Embora o senhor pareça ter melhorado no uso das coberturas.
+662 Q-que pessoa é essa...
+663 Obrigada. Ficou bem abaixo do esperado.
+664 N-não serve?
+665 Pelo visto, o seu uso das coberturas continua o mesmo.
+666 M-mestre.....
+667 Então você é o novo dono de lámen. O Jin me falou.
+668 Que tal preparar uma tigela para mim também?
+669 O prato fica por sua conta.
+670 Hum, razoável... Para agradecer, vou ler a sua sorte.
+671 Posso acertar, posso errar, errar, errar... Atchim!
+672 Háááá!!
+673 Eu? Sou a Umeyo da tabacaria.
+674 Mas à noite leio a sorte na Saída Leste da estação Naruto.
+675 Sim, siga as minhas palavras e terá paz no lar e prosperidade nos negócios, sem falta.
+676 Hyah, hyah, hyah.
+677 Sua sorte de hoje é boa!
+678 Com licença! Boa noite.
+679 Quer alguma coisa? A esta hora...
+680 Hoje não tem leitura de sorte?

@@ -1,0 +1,269 @@
+2460 Descurpa...
+2461 Toma, ocê deve tá com fome. Come.
+2462 Ah, isto é...!?
+2463 É. O lámen de missô que ocê gosta. Este tio aqui fez
+2464 especialmente pra ocê.
+2465 ...É bão. É bão demais!
+2466 Na verdade eu queria pedi descurpa pro senhor.
+2467 O senhor tinha vortado e eu não abri a boca.
+2468 Briguei com a mãe por causa disso e, quando vi, tinha saído de casa.
+2469 Mas quando vi o rosto do senhor depois de tanto tempo, não consegui dizê nada.
+2470 ...Aí saí correndo.
+2471 Mas o senhor me procurou com tanto esforço.
+2472 Tá bão. Já passou...
+2473 Pai, descurpa.
+2474 Uuh, que história bonita, mestre. Que boooom.
+2475 Obrigado por tudo, tio. ...É mesmo.
+2476 Mandaram da roça. Se quisé, fica pro senhor.
+2477 O tio ganhou "maçãs" do Matsuzinho.
+2478 Então inté.
+2479 Logo vou vortá pra roça, é época de colheita.
+2480 Que bom, hein.
+2481 Vou vê a cara dos menino depois de tanto tempo.
+2482 Falta poco pra eu vortá pra roça.
+2483 Que expectativa.
+2484 Quero vê logo a cara do meu menino.
+2485 No dia seguinte...
+2486 É amanhã, não é? Que o Matsuzinho volta para a roça.
+2487 É...
+2488 Espero a lembrancinha, hein.
+2489 Está meio desanimado, não?
+2490 Que nada... Inté.
+2491 O Matsuzinho está esquisito. Não está animado para voltar?
+2492 A esta hora o Matsuzinho já deve estar chegando na roça.
+2493 Andava meio desanimado, mas vendo os filhos com certeza...
+2494 vai se animar, né.
+2495 Ué?
+2496 Não é o Matsuzinho?
+2497 Espere, por favor!
+2498 E no dia da partida do Matsuzinho...
+2499 Acho que peguei um resfriado e não peguei o trem.
+2500 Muito tempo na cidade, o corpo amoleceu...
+2501 Que pena. Mas a roça não foge.
+2502 Vá amanhã, ora.
+2503 É-é...
+2504 Mas...
+2505 no outro dia, e no outro, o Matsuzinho não voltou para a roça.
+2506 O que houve? Seus filhos estão esperando.
+2507 ...Eu sei, mas eu...
+2508 quero vortá e não posso...
+2509 Eu vivo jogando, né? Outro dia me empolguei demais.
+2510 Com um tal Tatsukichi do Mangan, que tem carrinho de lámen como o senhor.
+2511 Levou tudo de mim.
+2512 Aí não pude comprá o presente que prometi pros menino.
+2513 ...Não tenho cara pra encará eles.
+2514 O que eu faço...
+2515 T-Tatsukichi!? Não, o Tatsukichi não é desse tipo!
+2516 Mestre, o que vamos fazer?
+2517 ...Descurpa.
+2518 É bão... Que coisa boa...
+2519 Queria mesmo vortá pra roça...
+2520 Tio, descurpa. Resolvi vortá assim mesmo.
+2521 Vou pedi descurpa direitinho pros menino.
+2522 Hum? Que foi?
+2523 Isto é...?
+2524 Hã? Lembrança? ...Pros menino?
+2525 Lámen pra viagem?
+2526 ...Descurpa, brigado mesmo...
+2527 E aí, tio.
+2528 T-Tatsukichi!!
+2529 O Matsuzinho estava aqui agora, não? Somos parceiros de jogo.
+2530 Então quem tirou tudo dele foi mesmo o senhor!?
+2531 Que jeito de falar. Só curtimos uma partida honesta.
+2532 Se não quer perder, que pare. Quem não sabe a hora de parar vira pato.
+2533 Então, adeus. Hu, hu, hu.
+2534 O Tatsukichi era esse tipo de pessoa... Que choque...
+2535 O que eu faço...
+2536 Com licença.
+2537 E aí, Matsuzinho, estava aqui, é?
+2538 Seu T-Tatsukichi... por que aqui?
+2539 Esqueci uma coisa. Tome, presente de despedida.
+2540 I-isto é...?
+2541 Uma luva e um urso de pelúcia. Os seus filhos queriam, não?
+2542 Seu Tatsukichi... eu... eu...
+2543 Nem esquente. Outro dia me caiu um dinheiro fácil.
+2544 Por isso estou generoso.
+2545 Quando voltar, quero uma partida.
+2546 ...Descurpa, descurpa mesmo.
+2547 E brigado pro senhor também, tio...
+2548 Heh, me pegaram numa hora que me deixa sem jeito.
+2549 É que fazer criança chorar tira o meu sono. Então, adeus.
+2550 ...O Tatsukichi não era má pessoa mesmo.
+2551 Opa. Posso encostar aqui do lado?
+2552 ...Já ouvi o seu nome. O tio da charamela, né?
+2553 Hu, hu, hu... Eu? Sou o Tatsukichi.
+2554 Tem quem me chame de "Tatsukichi do Mangan".
+2555 Só um andarilho à toa.
+2556 Deixe de cerimônia. Hoje ganhei bonito no mahjong, estou de bom humor.
+2557 Hoje não trabalho mais. É ir para casa e dormir.
+2558 Ufa, me vê uma?
+2559 Hu, hu, hu... Às vezes dá vontade de provar o lámen dos outros.
+2560 ...Olhe, o preço deste lámen... quer apostar comigo?
+2561 Como é contra amador, é uma bem simples. ...Que tal?
+2562 Beleza, fechado!
+2563 Se eu ganhar... não pago o lámen.
+2564 Se eu perder, pago o dobro. ...Certo?
+2565 Hum... deixe ver...
+2566 O próximo freguês deste carrinho vai ser "homem" ou "mulher"...
+2567 O que acha?@?"Homem"@?"Mulher"
+2568 "Mulher"... então eu fico com "homem". Vamos ver.
+2569 Tsc... perdi.
+2570 Ganhar de mim no jogo... você é bom, coroa.
+2571 ...Eu sei! Perdi, pago direitinho.
+2572 A propósito, coroa... quero perguntar uma coisa...
+2573 Com o seu talento, dava para ter a própria loja...
+2574 ...Por que continua no carrinho?
+2575 Heh, heh, heh, heh...
+2576 Você é mesmo esquisito. Acho que vamos nos dar bem.
+2577 Estou há mais tempo neste bairro. Conheço bem.
+2578 Se quiser dicas de fregueses e de pontos, eu conto.
+2579 Não precisa agradecer, trabalhamos com o mesmo tipo de carrinho.
+2580 Hu, hu, hu... Até, a gente se vê.
+2581 ???
+2582 Do que falavam?
+2583 Hum, então foi isso.
+2584 Estou morta de fome. Tio, um lámen, por favor!
+2585 "Homem"... então eu fico com "mulher". Vamos ver.
+2586 Heh... foi mal, ganhei. O lámen é por sua conta.
+2587 Com licença. Este é o carrinho do tio da charamela?
+2588 S-sim... Quem é o senhor?
+2589 Ah, muito prazer... Sou Tomeno, da agência Naruto.
+2590 Na verdade, queria fazer uma reportagem sobre este carrinho.
+2591 Hããã?
+2592 A fama do tio eu ouvi da nossa Amano.
+2593 Vamos lançar um livro chamado "Casas de lámen excepcionalmente gostosas"
+2594 ...e queremos muito apresentar este carrinho.
+2595 Excepcionalmente gostosas... Dá até vergonha.
+2596 E então, pode colaborar?
+2597 Puxa, muito obrigado!
+2598 Já começando... sobre o "macarrão" usado aqui,
+2599 posso perguntar?
+2600 S-sim, pergunte o que quiser!
+2601 Qual é o "macarrão" mais usado aqui?
+2602 Deixe ver...@?Fino liso@?Médio liso@?Médio ondulado
+2603 É esse.
+2604 Hum, hum... Então a próxima pergunta...
+2605 Ippei respondeu em detalhes à reportagem de Tomeno.
+2606 ...Bem, muito obrigado.
+2607 Por hoje fico por aqui. Passo outra vez.
+2608 Sim! Bom trabalho!
+2609 Então, com licença.
+2610 Puxa, mestre, que pessoa bacana.
+2611 Olá, olá.
+2612 Ah, Tomeno, seja bem-vindo!
+2613 Desculpe, posso perguntar mais um pouco?
+2614 S-sim! Claro, claro.
+2615 Obrigado. Já começando, hoje...
+2616 quero saber sobre o "caldo" usado aqui...
+2617 Sim, pergunte o que quiser!
+2618 Qual é o "caldo" mais usado aqui?
+2619 Deixe ver...@?Shoyu@?Missô@?Sal
+2620 Hum, hum... Então a próxima pergunta...
+2621 Ippei respondeu em detalhes à reportagem de Tomeno.
+2622 ...Bem, muito obrigado.
+2623 Sim! Bom trabalho!
+2624 Puxa, mestre, que pessoa dedicada.
+2625 Tio, boa noite.
+2626 Ué, Megumi, há quanto tempo.
+2627 É, estava numa reportagem fora, com pernoite.
+2628 Só voltei hoje.
+2629 Ah, entendi... Por isso desta vez quem veio foi o Tomeno.
+2630 Hã, reportagem? ...Tomeno? ...Do que está falando?
+2631 Ora, Megumi! O Tomeno, da agência Naruto.
+2632 O do livro que vão lançar, "Casas de lámen excepcionalmente gostosas"...
+2633 E-espere, Ippei, o que está dizendo?
+2634 Não temos ninguém chamado Tomeno, nem plano de lançar esse livro.
+2635 Hã?... N-não pode ser... O que está acontecendo?
+2636 U-uma desgraça, tio!
+2637 T-Tarezo, agora não dá...
+2638 A-aquele tal de Tomeno
+2639 foi desafiar o Tatsukichi do Mangan!
+2640 Hããã??
+2641 Que coisa, você não aprende mesmo.
+2642 C-cale a boca! Desta vez vamos tirar a limpo qual lámen é melhor!
+2643 T-Tomeno! O que está fazendo?
+2644 Tomeno?
+2645 ...Bem, não preciso mais esconder...
+2646 Diante do tio, Tomeno começou a tirar o disfarce.
+2647 Sou grato a vocês. Graças a vocês juntei muitas informações...
+2648 T-Tomeno?
+2649 ...Ué? Parece o Tatsukichi...
+2650 ...Claro que parece, sou o irmão mais novo.
+2651 Hã? Irmão?
+2652 Sou Tomekichi do Haneman. Guardem bem.
+2653 T-Tomekichi...
+2654 ...Tanto faz, mas que nome.
+2655 E por que você... escondeu quem era?
+2656 Para vencer o lámen do mano!
+2657 O quê?
+2658 Soube que na cidade do mano havia um carrinho ótimo,
+2659 o do tio da charamela.
+2660 Para roubar o segredo do sabor, me fiz de repórter da agência Naruto e me infiltrei!
+2661 Que coisa... Que incômodo para a nossa empresa.
+2662 Graças a isso ficou pronto! Juntei os ingredientes mais vendidos no carrinho do tio:
+2663 o meu "lámen do Tomekichi"!
+2664 O que disse?
+2665 Vamos, mano, duelo! Não sou mais o de antes!
+2666 Desta vez este lámen vai fazer o mano me respeitar!
+2667 Juntou os ingredientes mais vendidos... Tudo bem, aceito o duelo.
+2668 Beleza, como sempre, vale a contagem de tigelas!
+2669 Abrimos o carrinho até esta noite; quem tiver mais tigelas vence... Certo?
+2670 ...É, faça como quiser.
+2671 A-a coisa ficou séria, mestre...
+2672 Que mau... Se eu soubesse, não teria contado ao Tomekichi
+2673 sobre o nosso lámen...
+2674 Hã?... Já sabe quem vence? Por quê?
+2675 E naquela noite...
+2676 Um, dois, três, polvo à vista...
+2677 Pois bem, fiz "227 tigelas"... E você, Tomekichi?
+2678 Uh... I-isso é sujeira, mano!
+2679 V-você aprontou alguma porque o bairro é seu!
+2680 S-só pode... Como o meu perfeito "lámen do Tomekichi" faria só "13 tigelas"...
+2681 T-13 tigelas?
+2682 Ora, nem dá disputa.
+2683 ...Bobo. Se não acredita, prove de novo esse lámen, direito.
+2684 Escute, Tomekichi.
+2685 Cada ingrediente tem
+2686 o seu próprio papel.
+2687 Se juntar só os populares, cada um impõe o próprio sabor...
+2688 e o lámen perde o equilíbrio.
+2689 E-entendi... era isso...
+2690 Não existe peça em que todos são o ator principal, não é? É a mesma coisa.
+2691 E-entendi...
+2692 É o Tatsukichi mesmo.
+2693 D-drogaaa! Mano, desta vez eu perdi...
+2694 Mas lembre-se: no próximo duelo não perco de jeito nenhum!
+2695 ...Ai, ai, não aprende mesmo.
+2696 No dia seguinte... Tatsukichi foi ao carrinho do tio.
+2697 ...Desculpe o incômodo que o meu irmão causou.
+2698 N-não, imagine.
+2699 Ele sempre foi assim, no lámen e no mahjong...
+2700 Não consegue vencer, mas vive implicando comigo, que sou o mais velho.
+2701 ...Com certeza ele adora o senhor.
+2702 Hã?
+2703 Não sai da cabeça o irmão mais velho, por isso vive implicando, não?
+2704 ...Hum, pare com isso.
+2705 Em vez de olhar o carrinho dos outros, ele tem de melhorar...
+2706 Senão não serve de adversário para mim.
+2707 Mesmo falando mal, Tatsukichi parecia contente.
+2708 Opa! É o tio, veio a calhar.
+2709 T-Tatsukichi... o que houve?
+2710 ...Desculpe, pode me adiantar um dinheirinho?
+2711 Hã?
+2712 É que eu estava brincando um pouco no pachinko ali...
+2713 e o bolso ficou vazio.
+2714 Por favor! ...50 mil... não, 30 mil está bom, hein?
+2715 I-isso assim... O que fazemos, mestre?
+2716 Não se preocupe, devolvo em dobro, sem falta, hein?
+2717 Vai emprestar? Puxa, me salvou.
+2718 Espere só, vou dar uma surra naquela máquina de pachinko.
+2719 Depois passo aqui!
+2720 Era o que dizia, mas...
+2721 ...Droga, estranho, ali tinha de sair prêmio.
+2722 Em matéria de jogo, nada como o mahjong...
+2723 Ai, ai... Tatsukichi, vá com calma no jogo.
+2724 Desculpe, tio, perdi até o dinheiro que peguei emprestado...
+2725 Devolvo o quanto antes.
+2726 Não, não pode ser, essas dívidas têm de ser acertadas...
+2727 Ah, tive uma ideia.
+2728 Me contrate neste carrinho pelo valor que peguei emprestado.

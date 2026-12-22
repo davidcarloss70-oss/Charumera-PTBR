@@ -1,0 +1,194 @@
+7517 Um lámen bem simples, o senhor fez.
+7518 Ah, sim...
+7519 Mas o cheiro parece forte...
+7520 O cheiro me incomoda um tanto.
+7521 Este aroma apetitoso me pega em cheio.
+7522 Com um pouco mais de aroma próprio, seria tentador...
+7523 Hum, falta o aroma característico.
+7524 Aroma... não tem?
+7525 De fato, o que interessa a este oficial é o macarrão.
+7526 Hoho!! Para este caldo...
+7527 Hum, hum, para este caldo...
+7528 Ah, sim, para este caldo...
+7529 Macarrão fino liso, certo?
+7530 É macarrão fino ondulado.
+7531 É macarrão médio-fino liso.
+7532 É macarrão médio-fino ondulado.
+7533 É macarrão médio-grosso liso.
+7534 É macarrão médio-grosso chato.
+7535 É macarrão médio com ovo.
+7536 É macarrão grosso liso.
+7537 É um erro.
+7538 É firme ao morder e desce fácil para a barriga.
+7539 Que mordida decidida, firme.
+7540 É elástico, mas corta bem no dente.
+7541 Um macarrão sem manias, dócil.
+7542 Liso e firme ao dente, é irresistível.
+7543 Um macarrão firme, de boa liga.
+7544 Por causa do ovo, sente-se o sabor dele.
+7545 Só o macarrão grosso elástico dá esta sensação.
+7546 No lámen o caldo é importante, mas...
+7547 a harmonia com o macarrão é o essencial.
+7548 Se este oficial pode opinar,
+7549 A firmeza do fino liso com este caldo: harmonia máxima.
+7550 A harmonia é boa... mas o caldo...
+7551 O fino liso firme e este caldo se realçam bem.
+7552 Acho a harmonia boa... mas o caldo...
+7553 Com este caldo, o fino liso firme vai razoável.
+7554 O fino liso firme não combina com este caldo.
+7555 Para o fino liso firme, este caldo é forte demais.
+7556 Erro na segunda ramificação.
+7557 O fino ondulado firme com este caldo é o máximo.
+7558 Este caldo combina bem com o fino ondulado.
+7559 Fino ondulado e este caldo: resultado razoável.
+7560 O caldo é intenso; com o fino ondulado fica pesado.
+7561 O fino ondulado agarra caldo demais e enjoa.
+7562 O médio-fino liso, elástico, agarra bem o caldo: harmonia perfeita.
+7563 Este caldo e o médio-fino liso combinam: dá gosto morder.
+7564 O médio-fino liso e este caldo: harmonia razoável.
+7565 O médio-fino liso não harmoniza com este caldo.
+7566 Que pena: com este caldo não se aprecia o médio-fino liso.
+7567 Um médio-fino ondulado comum, mas com este caldo é o máximo.
+7568 Este caldo parece cair bem no médio-fino ondulado.
+7569 Médio-fino ondulado e este caldo: razoável.
+7570 Para o médio-fino ondulado, este caldo é fraco.
+7571 Nem o médio-fino ondulado comum combina com este caldo.
+7572 O médio-grosso liso, firme, com este caldo é o máximo.
+7573 O médio-grosso liso firme vai bem com este caldo.
+7574 Médio-grosso liso com este caldo: razoável, creio.
+7575 Para o médio-grosso liso firme, o caldo sai perdendo.
+7576 Para o médio-grosso liso, falta força ao caldo.
+7577 O médio-grosso chato, firme, agarra bem o caldo. Harmonia perfeita.
+7578 O caldo acompanha bem o médio-grosso chato. Boa harmonia.
+7579 Com este caldo, o médio-grosso chato fica razoável.
+7580 Para o médio-grosso chato, falta algo neste caldo.
+7581 Perto do médio-grosso chato, o caldo sai perdendo.
+7582 O médio com ovo e este caldo forte: harmonia perfeita.
+7583 Este caldo realça o macarrão médio com ovo.
+7584 Para o médio com ovo, este caldo é adequado, talvez.
+7585 O médio com ovo e este caldo não se equilibram.
+7586 Este caldo estraga o sabor do macarrão médio com ovo.
+7587 O grosso liso firme com este caldo encorpado é o máximo.
+7588 Ao macarrão grosso elástico, o caldo responde bem.
+7589 Para o grosso liso, este caldo é adequado.
+7590 Perto do macarrão grosso elástico, este caldo é fraco.
+7591 O caldo não responde à força do macarrão grosso.
+7592 Enfim... é mais ou menos isso.
+7594 Que lámen sem nada, não é...
+7595 ...Tem cebolinha picada.
+7596 ...É nori picado.
+7597 ...É gengibre vermelho.
+7598 ...É alho tostado.
+7599 Ameixa... em conserva.
+7600 Cebolinha... asatsuki por cima.
+7601 Tem meio ovo cozido.
+7602 ...Tem naruto.
+7603 ...Tem manteiga.
+7604 ...É chashu de lombo.
+7605 ...É chashu de barriga.
+7606 ...Tem folha de nori.
+7607 Queijo fatiado... tem.
+7608 ...Tem miúdos de boi.
+7609 ...Tem cebolinha em tiras.
+7610 ...É menma.
+7611 ...É broto de feijão.
+7612 ...É milho.
+7613 ...É espinafre.
+7614 ...Tem orelha-de-pau.
+7615 ...Tem kimchi.
+7616 ...É broto de nabo.
+7617 ...É ervilha-torta.
+7618 ...É camarão tigre.
+7619 ...É wakame.
+7620 Ikura... por cima.
+7621 ...É... kamaboko.
+7622 ...É ovo frito.
+7623 Um montão de chashu de lombo.
+7624 ...É frango em tiras.
+7625 É chashu... derretendo.
+7626 ...É porco cozido.
+7627 ...Tem mentaiko.
+7628 ...Tem natto... por cima.
+7629 Inhame ralado... é isto.
+7630 Ora... tem matsutake.
+7631 ...É cebolinha em rodelas.
+7632 ...É chingensai.
+7633 Confeito... de chocolate... tem.
+7634 ...O ovo cozido, partido em dois.
+7635 Um monte de chashu de barriga.
+7636 Um monte de porco cozido.
+7637 Ora... um monte de cebolinha.
+7638 Ora! Um monte de cebolinha em tiras.
+7639 Um monte de broto de feijão.
+7640 Ora... tem lagosta.
+7641 ...É paiko.
+7642 Enguia grelhada... tem.
+7643 ...Barbatana... tem.
+7644 ...É molho chop suey.
+7645 Creme de cozido... é.
+7646 ...É curry.
+7647 ...É mapo tofu.
+7648 ...É carne grelhada.
+7649 ...É siri.
+7650 Tofu frito... é.
+7651 ...Tem picadinho de carne.
+7652 ...São legumes salteados.
+7653 ...Barra de chocolate... é.
+7654 Chashu de lombo... em colar.
+7655 ...Muita cebolinha boiando.
+7656 ...Cebolinha picada boiando em volta.
+7657 Folhas de nori... em volta da borda da tigela.
+7658 ...Tem gergelim.
+7659 ...Tem wonton.
+7660 Ora essa! F-folha de ouro!
+7661 Tofu... tem.
+7662 ...Um colar de alface.
+7663 A cebolinha picada parece amarrar o conjunto.
+7664 Assim o cheiro da cebolinha fica forte demais.
+7665 Picado, o nori realça o aroma.
+7666 O nori picado não combina com este lámen.
+7667 O gengibre vermelho faz falta: tira o ranço e firma o sabor.
+7668 Gengibre vermelho é clássico em Kyushu, mas não tirou o ranço.
+7669 O alho crocante e cheiroso. Um belo toque.
+7670 O gosto do alho acaba se metendo demais.
+7671 Um toque assim, como a ameixa, amarra o conjunto.
+7672 Esta ameixa não está servindo para nada.
+7673 A cebolinha faz efeito. Não pode faltar num lámen destes.
+7674 Cebolinha parece regra no lámen, mas aqui atrapalha.
+7675 Ovo cozido também é clássico. Ficou equilibrado.
+7676 O ovo cozido é mais marcante do que parece. Pense bem.
+7677 Naruto é mesmo um clássico do lámen.
+7678 É um erro achar que basta pôr naruto no lámen.
+7679 Manteiga combina mesmo com missô.
+7680 Neste lámen, a manteiga enjoa.
+7681 Vai bem, não? Um chashu de lombo bem clássico.
+7682 Para um chashu, ele quase não se nota.
+7683 Este chashu de barriga não se apaga no caldo forte.
+7684 Neste caso, o chashu de barriga enjoa.
+7685 A discrição do nori: um belo coadjuvante.
+7686 Este nori, com ou sem, tanto faz...
+7687 Queijo combina bem com missô, hein.
+7688 Queijo com missô é bom, mas o conjunto desandou.
+7689 Tirou bem o ranço dos miúdos. O tempero é bom?
+7690 O ranço dos miúdos incomoda um pouco.
+7691 Cebolinha em fios brancos dá um ar elegante.
+7692 A cebolinha é bonita, mas assim fica forte demais.
+7693 O menma é incrível: a gente nem liga, mas faz falta.
+7694 Não é certo achar que basta jogar menma em tudo.
+7695 Broto de feijão crocante, que bom. Vai bem com missô.
+7696 O broto de feijão meio que apaga o conjunto.
+7697 O milho dá um bom toque.
+7698 O milho vai bem, mas falta mais capricho.
+7699 O verde do espinafre é um belo toque de cor.
+7700 O espinafre talvez não case com este lámen.
+7701 A crocância da orelha-de-pau é ótima.
+7702 A orelha-de-pau sem gosto, será que...?
+7703 No kimchi, o bom é ser ardido e azedo, não é?
+7704 A força do kimchi está se metendo demais.
+7705 Refrescante; a crocância do broto de nabo é divertida.
+7706 Broto de nabo, hein...
+7707 Esta ervilha-torta... crocante e de cor bonita.
+7708 Esta ervilha-torta não diz nada.
+7709 Camarão pequeno, mas carnudo e gostoso.
+7710 O camarão é bonito, mas na hora de comer atrapalha?
+7711 O wakame abre o apetite e equilibra a nutrição.

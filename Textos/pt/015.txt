@@ -1,0 +1,279 @@
+4128 Não pergunte, vão rir de mim outra vez.
+4129 Quando eu era novo...
+4130 quer dizer, no primário, fui campeão 6 anos seguidos da "Mostra de Invenções".
+4131 O Kinzo se lembrou disso e montou um laboratório para mim.
+4132 Ultimamente não sai invenção que preste, e o Kinzo está bravo. É o que chamam de... má fase.
+4133 Então, com licença.
+4134 Hum... vai fazer um "lámen ultra-apimentado" ao meu gosto?
+4135 Agradeço, mas é impossível. O ardor que desejo não se explica com palavras.
+4136 Ah... que aflição. ......Hum!
+4137 É isso, tive um estalo! Basta fazer uma máquina que meça o "ardor"!
+4138 Ponho o meu gosto na máquina, e se a máquina der OK...
+4139 aí está o "lámen ultra-apimentado" que eu quero!
+4140 Uuuh! Há quanto tempo o bulbo não formigava! Ao trabalho já.
+4141 Acho que leva um tempo. Venha ver mais tarde. Até mais!
+4142 Desculpe. Ainda não ficou pronta. Lámen sem ardor não é lámen.
+4143 Só mais um pouco de paciência. Quando a máquina ficar pronta... vou voltar e continuar.
+4144 Uuuh, que pena! Falta só um pouco mais de estímulo que zuna.
+4145 Preciso correr! Vou voltar e continuar a pesquisa.
+4146 Tio, eu esperava por você! O "juiz de ardor" ficou pronto!
+4147 Este é o "juiz de ardor"!
+4148 Você conseguiu o "juiz de ardor".
+4149 É simples de usar. Põe o lámen pronto no juiz e...
+4150 Ah, tio! Quero um lámen!!!
+4151 É só pôr este lámen no juiz...
+4152 Falta muito
+4153 e ele julga o "ardor", assim.
+4154 O meu "ardor preferido" está gravado nele.
+4155 Quero um lámen com o ardor em que a máquina der "OK"!
+4156 Então espero, ansioso!
+4157 Uuuh! Que expectativa!!
+4158 Por Genzo, que fez o "juiz de ardor",
+4159 o tio decidiu completar o "lámen ultra-apimentado".
+4160 Depois de muitos erros, o tio criou o lámen mais "ultra-apimentado" que existe.
+4161 Depois de muitos erros, o tio criou o "lámen ultra-apimentado" definitivo.
+4162 Ficou pronto? Ficou, não é!!
+4163 Sirva logooo!!!
+4164 Vamos, depressa. Rápido!!
+4165 Hum, hum...!
+4166 É i-istooo!
+4167 V-v-v-v-v-v-v-v-v,
+4168 v-veeeeeio!
+4169 É isto, é isto, é isto, é isto!
+4170 Este "ardor" que excita o bulbo! Sinto o sangue ferver no corpo! M-maravilhooooso!
+4171 Tio, outra! Mais uma!!!
+4172 V-veeeeio! É demaaaais!!! Tio, outra tigela!
+4173 Puxa, fiquei satisfeito. Obrigado, tio!
+4174 Ah! Tive um estalo!! Sou mesmo um gênio!
+4175 Tio, se eu aprimorar o "juiz de ardor", sai uma coisa incrível! Sou mesmo um gênio!
+4176 Sabe o quê?
+4177 Não sabe, né. Porque é o que um gênio pensa!
+4178 Não, desculpe.
+4179 O "juiz de ardor" só mede o ardor.
+4180 Aprimorando, talvez dê para saber em "números" o equilíbrio do lámen!
+4181 Vai se chamar "Máquina de Lámen"! Hum, magnífico. Viva a ciência!!
+4182 Tio, não ficou contente?
+4183 Ora, com o lámen em números, fica mais fácil fazer lámen gostoso!
+4184 Bom, deixe comigo!!
+4185 Vai levar um tempinho, mas vou retribuir este "lámen ultra-apimentado"!!
+4186 Vamooooos! Mãos à obraaaaa!
+4187 E-então, mestre. Boa noite!
+4188 Tio, tem... um minutinho?
+4189 ...Hum. Então vou incomodar um pouco...
+4190 Tio, desculpe a demora.
+4191 A "Máquina de Lámen" enfim ficou pronta.
+4192 Você conseguiu a "Máquina de Lámen".
+4193 Desculpe... tão de repente, antes de fechar. Queria alegrar o tio e não aguentei esperar.
+4194 Sabe, tio...
+4195 Estou pensando em fechar o laboratório.
+4196 Não sai invenção que preste. O povo do bairro ri: "nessa idade..."
+4197 Não posso mais dar trabalho ao Kinzo. Acho que... é hora.
+4198 É... para ser sincero, eu também não queria parar.
+4199 Mas, sendo inventor, não inventei nada... Não tenho confiança para continuar...
+4200 Pare, não quero consolo.
+4201 Hum? Como usar a "Máquina de Lámen"? Não expliquei, não é.
+4202 É simples. Ponha o lámen pronto na máquina e ela diz em números.
+4203 Então vou embora. Amanhã tenho de ir ao Kinzo.
+4204 O quê? Esperar um pouco? Quer testar a "Máquina de Lámen"?
+4205 Comparar "o primeiro lámen que fez" com "o lámen mais famoso de agora"?
+4206 Interessante, acompanho.
+4207 Ooh, que horror. Agora o lámen atual...
+4208 Este é esplêndido!
+4209 Funciona que é uma beleza. Admiro a mim mesmo, admiro.
+4210 Mas isso é fruto do esforço do tio.
+4211 A "Máquina de Lámen" só mostrou o resultado.
+4212 Não, não precisa ficar tão contente...
+4213 É verdade, assim "um lámen ainda mais gostoso"
+4214 e "um lámen equilibrado" poderão ser comidos.
+4215 ......Huuum... pensando bem, é verdade.
+4216 O quê? Com a "Máquina de Lámen" dá para fazer até o "lámen hiperapimentado"?
+4217 Faça, por favor!!
+4218 Mas sem a "Máquina de Lámen" não dá. Ela é útil mesmo...
+4219 Então é isso!
+4220 É, está sendo útil, sim! Obrigado, tio!
+4221 Parece que o ânimo voltou! Amanhã recomeço com tudo!
+4222 Então vou indo. Conto com o "lámen hiperapimentado"!
+4223 Força, forçaaa!
+4224 Que bom que Genzo se animou. O tio ficou olhando a "Máquina de Lámen".
+4225 Com este aparelho, ele pode conhecer o próprio lámen.
+4226 Conhecendo, pode fazer um lámen ainda mais gostoso.
+4227 Quanto mais lámen gostoso, mais sorrisos.
+4228 Quanto mais sorrisos, menos sofrimento e menos coisas ruins.
+4229 Amanhã também quer levar a muita gente o lámen que faz sorrir...
+4230 O tio adora lámen. E gosta ainda mais de quem adora lámen.
+4231 Por isso, amanhã também o tio puxa o carrinho para encontrar sorrisos.
+4232 Medindo, medindo, bip bip bip... pipipipi...
+4233 Mas eu detesto.
+4234 Porque não arde!
+4235 Tio, desculpe a demora
+4236 A "Máquina de Lámen" enfim ficou pronta
+4238 Você conseguiu o item "Máquina de Lámen"
+4239 Desculpe... tão de repente, antes de fechar. Queria alegrar o tio e não aguentei esperar
+4240 Sabe, tio...
+4241 Estou pensando em fechar o laboratório
+4242 Não sai invenção que preste. O povo do bairro ri: "nessa idade..."
+4243 Não posso mais dar trabalho ao Kinzo. Acho que é hora...
+4244 É... Para ser sincero, eu também não queria parar
+4245 Mas, sendo inventor, não inventei nada... Não tenho confiança para continuar...
+4246 Pare, não quero consolo
+4247 Hum? Como usar a "Máquina de Lámen"? Não expliquei, não é
+4248 É simples. Ponha o lámen pronto na máquina e ela diz em números
+4249 Então vou embora. Amanhã tenho de ir ao Kinzo
+4250 O quê? Esperar um pouco? Quer testar a "Máquina de Lámen"?
+4251 Comparar "o primeiro lámen que fez" com "o lámen mais famoso de agora"? Interessante, acompanho
+4252 Ooh, que horror
+4253 Este é esplêndido. Mas eu detesto. Porque não arde!
+4254 Funciona que é uma beleza. Admiro a mim mesmo. Mas isso é fruto do esforço do tio.
+4255 A "Máquina de Lámen" só mostrou o resultado
+4256 Não, não precisa ficar tão contente... É verdade, daqui em diante "um lámen ainda mais gostoso" e "um lámen equilibrado"
+4257 poderão ser comidos ...... Huuum... pensando bem, é verdade
+4258 O quê? Com a "Máquina de Lámen" dá para fazer até o "lámen hiperapimentado"? Faça, por favor
+4259 Mas sem a "Máquina de Lámen" não dá... Ela é útil mesmo...
+4260 É, está sendo útil, sim! Obrigado, tio! Parece que o ânimo voltou! Amanhã recomeço com tudo!
+4261 Então vou indo. Conto com o "lámen hiperapimentado"! Força, forçaaa!
+4262 Que bom que Genzo se animou. O tio ficou olhando a "Máquina de Lámen". Com este aparelho, ele pode
+4263 conhecer o próprio lámen. Conhecendo, pode fazer um lámen ainda mais gostoso.
+4264 Quanto mais lámen gostoso, mais sorrisos. Quanto mais sorrisos, menos sofrimento e menos coisas ruins.
+4265 O tio queria que muito mais gente comesse o lámen que faz sorrir, e mal podia esperar pelo dia seguinte.
+4266 Amanhã também quer levar a muita gente o lámen que faz sorrir. O tio adora lámen. E de quem adora lámen
+4267 gosta ainda mais. Por isso, amanhã também o tio puxa o carrinho para encontrar sorrisos.
+4268 Ei, tem um minuto?
+4269 Olhe... eu resolvi ir embora deste bairro.
+4270 O bairro é bom... mas sou um andarilho que não para num lugar só.
+4271 Para onde o vento levar e der vontade... onde houver quem queira comer lámen...
+4272 Essa é a minha filosofia.
+4273 ...Então, adeus.
+4274 As palavras de Tatsukichi, ao partir, mexeram com o coração do tio.
+4275 Ir aonde houver quem queira comer lámen...
+4276 O tio sentiu inveja daquela vida tão livre.
+4277 Ah, achei! Tio, o Ippei se meteu numa!
+4278 O que foi, Ippei!? Amarelou!?
+4279 Fo, fo, fo, ainda é muito novo.
+4280 D-desculpe a demora! P-pronto, sirvam-se!
+4281 Ah, cheguei tarde...
+4282 Francamente, Ippei! Que loucura...
+4283 M-m-mestre!? P-por que está aqui!?
+4284 Fui eu que chamei!
+4285 Tio, escute. O Ippei fez um lámen novo por conta própria,
+4286 chamou até o Jin e o antiquário e está fazendo eles provarem.
+4287 M-mas e-eu só queria ajudar o mestre um pouquinho que fosse.
+4288 Ippei!! Escute, este lámen...
+4289 S-sim... n-não presta!?
+4290 ...Até que está muito bom.
+4291 S-sério!?
+4292 Claro. Não dá para distinguir do que o coroa faz.
+4293 Hum. Ainda há pontos verdes, mas, comparado aos outros do bairro, o sabor merece nota.
+4294 É... não está na hora de o Ippei andar com as próprias pernas?
+4295 Fo, fo, fo, é verdade.
+4296 F-fico feliz!
+4297 Quer que eu fale com o Kinzo? Para ajudar a abrir a sua casa.
+4298 N-não... e-eu sou só do mestre.
+4299 He, é. O natural é o Ippei ficar junto do coroa.
+4300 Né, velho.
+4301 ...Hum? É, sim.
+4302 O que foi...? Que cara séria é essa, pensando?
+4303 Não, nada de mais...
+4304 O tio ficou intrigado com a expressão do antiquário.
+4305 E naquela noite...
+4306 Ufa. Mestre, hoje também foi um sucesso.
+4307 E-e ainda me elogiaram... foi um bom dia.
+4308 Boa noite.
+4309 U-ué. O que houve?
+4310 Perdoem a hora, pode me dar um minuto?
+4311 Parece que chegou a hora.
+4312 H-hora de quê...?
+4313 M-mestre. O q-que será que quer dizer?
+4314 ...Patrão. Não quer levar o seu lámen de carrinho ao país inteiro?
+4315 A-ao país inteiro!?
+4316 Para elevar o lámen de carrinho, escolho os carrinhos que valem... e os envio por todo o Japão.
+4317 Patrão, o seu lámen tem sabor à altura.
+4318 Represente todos os carrinhos e leve o seu sabor a todo o Japão.
+4319 ...O bairro Naruto, você já se formou nele.
+4320 M-mestre! Que incrível! E-e-eu vou junto!
+4321 Ora, se até você for, o que será da loja?
+4322 Você fica e sucede o patrão.
+4323 Ah... é i-isso!? Separar do mestre é duro.
+4324 M-mas... entendi. Do resto e-eu cuido.
+4325 Sei que você tem apego a este bairro.
+4326 Não precisa decidir já. Pense com calma.
+4327 Quando se decidir, venha a mim.
+4328 M-mestre... o que pretende fazer...?
+4329 ...Q-que tal consultar os outros?
+4330 Hã? Vai guardar segredo por ora?
+4331 Quer pensar sozinho com calma? ...Entendi...
+4332 E-então, mestre... vou me retirando.
+4333 O tio pensou... em Tatsukichi, em Ippei, e nas palavras do antiquário...
+4334 O que devia fazer... O tio pensou muitas e muitas vezes.
+4335 E amanheceu.
+4336 D-da loja eu cuido. Fique à vontade.
+4337 O tio pensou. Em Tatsukichi, em Ippei, e nas palavras do antiquário...
+4338 O que devia fazer. O tio pensou muitas e muitas vezes.
+4339 Já se decidiu...?
+4340 Hum, muito bem.
+4341 Mas antes, há uma coisa que esqueci de dizer.
+4342 Primeiro, procure me deixar satisfeito.
+4343 Use este "molho secreto" e faça um lámen.
+4344 ...O "melhor lámen do Japão".
+4345 Mostre-me tudo o que aprendeu até hoje.
+4346 Assim, veja...
+4347 dou-lhe a "Charamela Lendária"... de que um dia lhe falei.
+4348 Então, estarei esperando.
+4349 Equilíbrio do sabor. Combinação dos ingredientes. Se o lámen não for perfeito em tudo, não me satisfaço.
+4350 Para me servir o lámen, basta trabalhar tarde da noite.
+4351 Eu mesmo irei até você.
+4352 Nem é preciso dizer: não esqueça de pôr o lámen à venda.
+4353 Tente quantas vezes for, sem desistir.
+4354 Com o seu talento, um dia com certeza fará o "melhor lámen do Japão".
+4355 Certo? Repito: não esqueça de usar o "molho secreto".
+4356 ...O "melhor lámen do Japão" ficou pronto?
+4357 Deixe-me provar...
+4358 O-o que foi? Hã, o "melhor lámen do Japão"!?
+4359 ...I-incrível! O mestre consegue, com certeza!
+4360 Força!
+4361 ...Hum.
+4362 ...I-isto é...
+4363 Como se aperfeiçoou... Você é o melhor dono de lámen do Japão.
+4364 Hum! Com isto não há erro. Espalhe este sabor por todo o país!!
+4365 Para isso, eu também ajudo...
+4366 ...Por que está calado?
+4367 Então vou provar...
+4368 ...O que disse? Recusa?! Vai ficar no bairro...
+4369 Só fez o "melhor lámen do Japão" graças à gente deste bairro?
+4370 ...Quer ficar para sempre neste bairro e continuar fazendo lámen...
+4371 Para toda a gente do bairro...
+4372 É assim... Foi o que decidiu.
+4373 O seu coração sincero... chegou até mim!
+4374 É quem assim age que merece ter esta "Charamela Lendária".
+4375 O antiquário entregou ao tio a "Charamela Lendária".
+4376 Parece que você já sabe.
+4377 A alegria não só de dar lámen às pessoas, mas de fazê-las felizes com lámen.
+4378 Então entende que não deve usar o poder misterioso desta charamela, não é?
+4379 Você é, no verdadeiro sentido, o "melhor dono de lámen do Japão"!
+4380 Tio!
+4381 O Ippei me contou. Que você ia ver o velho do antiquário.
+4382 ...E aí, o que deu!?
+4383 Fo, fo, fo...
+4384 Nós... a gente deste bairro tem sorte.
+4385 Um dono de lámen tão esplêndido vai ficar no bairro para sempre.
+4386 H-hãã!? E-e-então...
+4387 ...M-mestre!! Vai ficar no bairro!?
+4388 Uééééééén!
+4389 E-e-eu quero mesmo é ficar com o mestreeeee!
+4390 Esse Ippei...
+4391 Ai, ai... que gente sem jeito.
+4392 Acabei perdendo a hora de viajar. Bom, fico aqui mais um tempo.
+4393 O tio pensou:
+4394 "Eu virei mesmo o 'melhor dono de lámen do Japão'."
+4395 Sim, o "dono de lámen mais feliz do Japão".
+4396 E o tio pensou: por esta gente, para sempre,
+4397 vou continuar fazendo lámen gostoso.
+4398 ...Hum
+4399 ...Huuum...
+4400 Será que me enganei...
+4401 Achei que você faria um lámen mais gostoso...
+4402 Para levar ao país inteiro, ainda falta muito.
+4403 ...A sua verdadeira força não é só isto, não é?
+4404 Falta muito empenho!
+4405 Hum? Você... parece contente?
+4406 Então é isso... No fundo não queria deixar este bairro.
+4407 Bem, talvez seja bom assim...

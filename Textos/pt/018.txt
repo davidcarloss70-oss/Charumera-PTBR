@@ -1,0 +1,141 @@
+4984 Molho
+4985 Segredo
+4986 Dashi
+4987 Tigela
+4988 Massa
+4989 Cobert.
+4990 Define o tempero do caldo.
+4991 Na dose certa, dá mais profundidade.
+4992 Base do caldo.|Importam a dose e a mistura.
+4993 Combine com a cor do caldo para ficar bonito.
+4994 A massa certa é a que casa com o caldo.
+4995 Coberturas.|Escolha e elas se arrumam sozinhas.
+4996 Registrar lámen
+4997 Dê um nome|ao lámen.
+4998 Registre o lámen no cardápio.
+4999 Lámen à venda
+5000 Pôr este lámen à venda.|(× cancela)
+5001 Mudar nome
+5002 Nome da casa
+5003 Dê um nome|ao carrinho.
+5062 Verificando o cartão de memória.|Não retire o cartão nem o controle.
+5063 Dados de "Charamela" carregados.||Aperte um botão.
+5064 Não foi possível ler os dados de "Charamela".
+5065 O cartão não tem dados de "Charamela".
+5066 Não há cartão de memória.
+5067 Parar de carregar?|[○ Sim / × Não]
+5068 Escolha o que carregar.
+5069 Verificando o cartão de memória. Não retire o cartão nem o controle.
+5070 Os dados de "Charamela"|estão corrompidos.
+5071 Não há dados de "Charamela" no cartão.|Criar agora?|[○ Sim / × Não]
+5072 Escolha onde salvar.
+5073 Parar de salvar?|[○ Sim / × Não]
+5074 Formatar o|cartão de memória?|[○ Sim / × Não]
+5075 O cartão de memória|não está formatado.
+5076 Salvando dados de "Charamela".|Não retire o cartão nem o controle.
+5077 Não foi possível formatar|o cartão de memória.
+5078 Faltam blocos no cartão.|Para salvar "Charamela"|são precisos 2 blocos.
+5079 Não foi possível salvar|os dados de "Charamela".
+5080 Formatando o cartão de memória.|Não retire o cartão nem o controle.
+5081 Sobrescrever os dados|de "Charamela"?|[○ Sim / × Não]
+5082 Dados de "Charamela" salvos.||Aperte um botão.
+5087 Demais, tio. Nunca comi um lámen assim.
+5088 Estava bom. Mas é um pouco demais.
+5089 Estava bom. Mas é meio luxuoso, né.
+5090 Estava bom. Mas não gosto deste cheiro forte.
+5091 Estava bom. Mas tão ardido só quando eu crescer.
+5092 É gostoso, né.
+5093 Estava bom. Mas faltou um pouquinho.
+5094 Estava bom. Mas queria mais caprichado.
+5095 Estava bom. Mas falta cheiro de lámen.
+5096 Estava bom. Mas não está meio doce, tio?
+5097 Hum. Não consigo comer tanto.
+5098 Hum. Acho luxuoso demais.
+5099 Hum. Não gosto muito deste cheiro.
+5100 Hum. Ardido não é comigo.
+5101 Mais ou menos, né?
+5102 Hum. Faltou um pouco.
+5103 Hum. Queria um mais caprichado.
+5104 Hum. Não cheira muito a lámen.
+5105 Hum. Está meio doce.
+5106 Não dá para comer tanto. Que exagero!
+5107 Tão chique assim me tira a fome.
+5108 Eca! Não dá para comer um lámen tão fedido.
+5109 Ui! Ardido demais, tio. Criança não come.
+5110 Assim não encho a barriga!
+5111 Capricha mais. Eu também sou gourmet!
+5112 Não tem cheiro nenhum de lámen!
+5113 Tio. Este lámen está doce!
+5114 Incrível, tio! Nunca comi um lámen assim.
+5115 Estava bom. Mas é um pouco demais para mim.
+5116 Estava bom. Mas é um tantinho luxuoso.
+5117 Estava bom. Mas não gosto muito do cheiro.
+5118 Estava bom. Mas tão ardido só quando crescer.
+5119 Estava bom. Mas eu ainda comeria mais.
+5120 Estava bom. Mas queria mais caprichado.
+5121 Estava bom. Mas quase não cheira a lámen.
+5122 Hum. Não consigo comer tanto.
+5123 Hum. Luxo demais não é comigo.
+5124 Hum. Não gosto muito deste cheiro.
+5125 Hum. Ardido não é comigo.
+5126 Obrigada. Estava razoável.
+5127 Hum. Um pouco mais seria bom.
+5128 Hum. Queria um mais caprichado.
+5129 Hum. Não cheira a lámen.
+5130 Não consigo comer tanto. Chega!
+5131 Luxo demais, perco a vontade!
+5132 Uaa! Não como um lámen tão fedido.
+5133 Ardido demais, tio! Criança não come.
+5134 Não encho a barriga de jeito nenhum!
+5135 Capricha mais. Eu também sou gourmet!
+5136 Nossa, nunca vi um lámen assim! Ótimo!
+5137 É gostoso. Só não gostei de ser tanto.
+5138 É gostoso. Só é luxuoso demais, fico sem jeito.
+5139 É gostoso. Só o cheiro forte me incomoda um pouco.
+5140 É gostoso. Só acho forte o ardor.
+5141 É gostoso. Dá vontade de vir todo dia.
+5142 É gostoso. Só queria um pouco mais de sustança.
+5143 É gostoso. Só queria mais requinte.
+5144 É gostoso. Só queria mais cheiro de lámen.
+5145 É gostoso. Só acho meio doce.
+5146 Hum. É um pouco demais.
+5147 Hum. Luxo demais para eu vir todo dia.
+5148 Hum. O cheiro me atrapalha de comer.
+5149 Hum. É um pouco forte demais.
+5150 Hum. Razoável.
+5151 Hum. Ficaria contente com mais.
+5152 Hum. Queria um mais caprichado.
+5153 Hum. Devia cheirar mais a lámen.
+5154 Hum. Acho um pouco doce.
+5155 Urp! É muita coisa, não dou conta.
+5156 Uau! Só ingrediente caro, fico intimidado.
+5157 Hum! Não suporto lámen tão fedido.
+5158 Não suporto coisa tão ardida.
+5159 Com tão pouco nem sinto que comi.
+5160 Um lámen tão pobre não me basta.
+5161 Não cheira nada a lámen.
+5162 Ué? Doce demais para mim.
+5163 Uoooh, que delícia! Venho 3 vezes por dia!
+5164 Ossu! Emocionante! Mas não cabe mais!
+5165 Ossu! Emocionante! Mas é meio luxuoso!
+5166 Ossu! Emocionante! Mas o cheiro incomoda um pouco!
+5167 Ossu! Emocionante! Mas arde um pouco demais!
+5168 Ossu! Emocionante! Obrigado, tio!
+5169 Ossu! Emocionante! Mas queria um pouco mais!
+5170 Ossu! Emocionante! Mas queria mais requinte!
+5171 Ossu! Emocionante! Mas queria mais cheiro de lámen!
+5172 Ossu! Emocionante! Mas achei meio doce!
+5173 Hum. Para mim foi um pouco demais!
+5174 Hum. Luxo demais para vir todo dia!
+5175 Hum. O cheiro me atrapalha de comer!
+5176 Hum. É um pouco forte demais para mim!
+5177 Hum. Razoável!
+5178 Hum. Um pouco mais seria bom!
+5179 Hum. Preferia mais caprichado!
+5180 Hum. Queria mais cheiro de lámen!
+5181 Hum. Acho meio doce!
+5182 É demais, não dou conta!
+5183 Um lámen tão luxuoso não dá todo dia!
+5184 Lámen tão fedido não quero mais!
+5185 Ardido demais, meu corpo até estranha!
+5186 Com tão pouco não tenho força! A barriga não se contenta!
